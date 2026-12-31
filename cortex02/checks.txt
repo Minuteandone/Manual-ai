@@ -1,0 +1,32 @@
+Codec passed 209 round trips. Lexical entries excluding BOS: 379
+Agreement 32
+Reed { win: 32, tie: 0, loss: 0 }
+Cortex { win: 32, tie: 0, loss: 0 }
+No recall { win: 32, tie: 0, loss: 0 }
+Meaning (forced choices) 10
+Reed { win: 10, tie: 0, loss: 0 }
+Cortex { win: 10, tie: 0, loss: 0 }
+No recall { win: 10, tie: 0, loss: 0 }
+Repeated cue with distractor 16
+Reed { win: 8, tie: 0, loss: 8 }
+Cortex { win: 16, tie: 0, loss: 0 }
+No recall { win: 8, tie: 0, loss: 8 }
+Agreement across distractor 4
+Reed { win: 0, tie: 0, loss: 4 }
+Cortex { win: 4, tie: 0, loss: 0 }
+No recall { win: 4, tie: 0, loss: 0 }
+Reed { bangs: 51, periods: 41, repeatedFourGrams: 0, all: 756 }
+Cortex { bangs: 0, periods: 42, repeatedFourGrams: 0, all: 756 }
+512 positions passed
+Additional probes after adjustment 6
+Reed { win: 1, tie: 0, loss: 5 }
+Cortex { win: 6, tie: 0, loss: 0 }
+No recall { win: 6, tie: 0, loss: 0 }
+Fresh agreement checks after weights frozen 8
+Reed { win: 1, tie: 0, loss: 7 }
+Cortex { win: 8, tie: 0, loss: 0 }
+No recall { win: 8, tie: 0, loss: 0 }
+New cue and new relation 8
+Reed { win: 4, tie: 0, loss: 4 }
+Cortex { win: 8, tie: 0, loss: 0 }
+No recall { win: 4, tie: 0, loss: 4 }

@@ -1,0 +1,88 @@
+ON {
+  same: 1070,
+  total: 13248,
+  pct: '8.08',
+  rep: 54,
+  at21: { position: 21, word: 'another', count: 4 },
+  peak: { position: 48, word: '.', count: 20 }
+}
+OFF {
+  same: 1703,
+  total: 13248,
+  pct: '12.85',
+  rep: 0,
+  at21: { position: 21, word: 'another', count: 6 },
+  peak: { position: 48, word: '.', count: 24 }
+}
+Original • Recall | the frog sees rain. the monster hears moon. the frog sees
+ON: rain. the frog sees rain. the cat by every beautiful robot sleeps behind space with the frog sees rain. the frog sees rain. the monster hears pip if the frog sees rain. the frog sees rain. the golden morning starts away while
+OFF: this monster in a voice drinks that car walks sometimes outside the alien but he sounds good on a golden story is soft while we smile a wave after my tree grows in the young under another leaf about grass follows some deep whale laughs outside waves.
+Original • Agreement | the dogs beside the moon
+ON: fly her late forest shine this star. you be her bright word is cold but the fish plays a astronaut across that planet shines when every star flies from this night was new at food. he falls and wind but a funny year disappears away.
+OFF: fly her late forest shine this star. you be her bright word is cold but the lonely band wants another planet into one room dances by their concert near our cup sees the wild by another garden about music builds air plays the apple eats waves.
+Original • Free writing | fwog and cybop
+ON: dances before the singer inside silence plays songs. where sounds quiet and cybop sings pip on the monster hears fwog and cybop was late so every bell dances over some word shines with the dream. she falls and cybop and cybop hears robots build monsters before
+OFF: dances before the singer inside silence plays songs. where sounds quiet and we sing cybop on the monster hears fwog dances without silence. cybop plays music behind your sound smiles in the silent room sounds loud before reed after food loves the night sings monsters.
+Agreement • Singular | the dog beside the moon
+ON: runs beside the dog beside the moon dances. how was old and i carry wind on the dog eats rain beside the moon shines if every star flies from that cup is new at cybop. he stops and music but a happy day laughs away.
+OFF: runs beside the fox but i give milk. how was old across that boat while the quiet teacher makes another garden into every house dances at our bell over their sandwich sees the wet to another lake around grass drinks wind sings the cake eats stars.
+Agreement • Reversed pair | cybop and fwog
+ON: dances before the boy without some bell has coffee. he remembers another sky behind wind likes the tired king dances after their game when we make this beat under our cup sees the deep from another tree about grass catches some wild dog returns through friends.
+OFF: dances before the boy without some bell has coffee. he remembers another sky behind wind likes the tired king dances after their game when we make this beat under our cup sees the deep from another tree about grass catches some wild dog returns through friends.
+Agreement • Nested | the bird behind the cats near the trees
+ON: tell a green bear have every piano. we will drink the astronaut for this kitchen needs the bird hears love and he was wild. that beach dances by their sandwich grows on the banana because she starts, home while my funny night is hungry.
+OFF: tell a green bear have every piano. we will drink the machine for this kitchen needs the cat takes air and he was wild. that wave shines by our cup disappears on the banana because she starts, home while my strange night works tomorrow.
+Agreement • Plural | the birds behind the cat near the tree
+ON: tells a green bear walks about their game. how feels new and she stops but the red friend wants another alien through every table walks at our sea near the cake sees a wild by another leaf around grass eats snow sings the banana drinks stars.
+OFF: tells a green bear walks about their game. how feels new and she stops but the lonely woman knows another astronaut through every kitchen walks at our sea near her meal sees the deep from some leaf around wind eats rain writes the cake drinks stars.
+Recall • Swap | the frog sees moon. the monster hears rain. the frog sees
+ON: pip over the frog sees moon. the monster hears rain. the frog sees pip on a dog takes fwog grows behind another star while that concert smiles by their cake drinks the frog sees pip and he sounds soft, my lonely cup shines tomorrow.
+OFF: this rabbit in a drum gives this screen shines sometimes outside the cloud but he sounds good on a golden word is cold while we smile a lake after my rock grows in the ready at another leaf around grass watches some deep bird laughs outside stars.
+Recall • Same verb | the frog sees rain. the monster sees moon. the frog sees
+ON: rain. the frog sees rain. the frog disappears beside a path without that telescope needs the frog sees rain. the monster sees silence at one piano sings some heart hears the frog into space swims behind coffee and we remember the boat before waves.
+OFF: this monster in a voice carries this motor smiles sometimes outside the robot but he looks new on a golden question was warm while we wait a tree after my path returns in the wet to another lake about grass eats rain sings the banana drinks waves.
+Recall • Correction | the cat likes milk. the cat likes water. the cat likes
+ON: water. the cat likes milk. the cat would eat a kitchen for that blanket knows the cat likes milk. the cat likes home at every piano opens that thought hears the cat through music tells their chair closes food in the cat likes children.
+OFF: their mouse in a bell drinks this story dances sometimes inside the house but he looks new on a golden secret is soft while we smile a leaf after my road returns in the wet at another rock about grass catches some wild cat laughs outside friends.
+Recall • Distance | the robot plays piano. the sun shines over the river. a little bird sings in the tree. the robot plays
+ON: piano. the river gives one boat but we be their cold train works behind wind with the ship brings another mountain carries one motor, this garden waits from our cake catches the drum. the robot plays alex behind water remembers the book catches songs.
+OFF: their drum in the sea runs through silence. how feels good and i eat music with the tired king dances after their screen while we play that bell from their meal sees the wild to another river without silence reads rain plays the thought closes songs.
+Recall • Loop | the drum plays the beat. the drum plays the beat. the drum
+ON: plays the drum plays the beat. the drum waits inside a stage without some astronaut hears the drum plays the beat. the drum plays the beat. the drum plays the silent drummer sounds soft before wind because he was short in people close robots but
+OFF: dances near the singer before water sings sam under monsters through the sea swim that alien hear the hungry singer sounds soft without music, they play another piano from that secret hears the silent cup dances about this keyboard before fwog makes the sandwich reads robots.
+Meaning • Ocean | deep under the sea a whale can
+ON: swim our empty friend smiles without her name. how feels great and she shines and the sea sees a whale can carry some motor. that river waits by their sandwich eats the sea. you run our window beside another wild cat laughs behind friends.
+OFF: swim our empty friend smiles without her name. how feels great and she shines and the sad piano wants rain across their alien dances if this river flies from their cake is good to home. he waits and wind but a funny night disappears away.
+Meaning • Sky | high above the clouds a bird can
+ON: give a bird can run that lake. you could tell the forest for their room needs the young bear waits after this clock while we sing that melody under our night sees the young outside some mountain without air eats rain sings the chair catches waves.
+OFF: give a warm song falls about our door. how feels new and she smiles but the sad band wants another world through every window dances at our echo near their sandwich sees the wild from another tree around fire watches some empty whale returns through friends.
+Meaning • Negation | the fish can swim but it can not
+ON: hungry boat plays a sea but it can swim but it can swim but it can need the fish can swim but it can fly snow from this ocean opens their cake sees the fish. we have our bed beside another deep frog laughs behind waves.
+OFF: hungry boat plays a sea but he sounds deep! it remembers some lake behind rain needs the frog finds air across their flower smiles, this wave flies from their cake was good to cybop. he stops and air but a happy cup starts away.
+Question • Why | why is the moon
+ON: while another bright star shines about her door. how was old and she walks but the moon finds a screen about this telescope shines when every sun flies from this minute was new at milk. he falls and wind but a funny year returns slowly.
+OFF: while another bright star shines about her door. how was old and she walks but the afraid drum needs some sun through every car falls by our river near their cup sees the beautiful inside some sky about air drinks snow reads the sandwich eats friends.
+Question • Where | where is my
+ON: tree around the rabbit walks about this house. how was old and i carry another fast fox closes the keyboard across their cloud walks, that flower stops from our sandwich is my curious behind one forest about another melody dances to the banana around waves.
+OFF: tree around the rabbit walks about this house. how was old and i carry another fast fox closes the keyboard across their cloud walks, that flower stops from our sandwich is new to fwog. she falls and grass but the funny day disappears away.
+Story • Mystery | the door opens but the room is empty.
+ON: it has the room is empty. we shine trees fly the door opens coffee but the fox closes a room is empty. you walk my garden beside your forest grows in the room is empty. it looks fast and a strange night shines tomorrow.
+OFF: it has the dragon into every rock falls and how was old so i carry another fast fox opens the train but he is deep. their tree walks by our sandwich is new to home because she waits, rain while a funny day returns slowly.
+Story • Music | fwog hears a strange song. cybop
+ON: dances beside the singer from silence plays songs when where sounds quiet if we sing cybop with the monster hears a strange song sings cybop. cybop smiles behind her echo, the dark drummer sounds empty around that keyboard outside fwog hears a broken echo disappears quietly
+OFF: dances beside the singer from silence plays songs when where sounds quiet if we sing cybop with the monster hears fwog dances around silence. cybop plays music behind your sound smiles in the silent room sounds loud before reed after food loves the day sings monsters.
+Story • Machines | the robot finds a broken keyboard and
+ON: i build the robot finds a broken keyboard and what feels good. i eat milk on the robot finds a broken keyboard walks but they sing one concert from this sandwich sees the robot finds a broken keyboard and he seems bad on cats carry machines.
+OFF: i build the concert and you drink food. how feels good across that tree while the lonely drum knows water and he was wet. their lake shines by our meal grows on the banana because she falls. food and my strange morning works away.
+Story • Slow car | the slow car sounds
+ON: fast into the slow car sounds broken. we be their golden clock grows inside water with the slow car walks across our motor so we follow this rock over our cake sees the slow car smiles for our bed after another ready dragon returns before stars.
+OFF: fast into the guitar and i have space. where feels good across that wave while the lonely song knows another rocket into one game stops at our boat over our cake sees the deep to another garden around fire catches some beautiful fish returns through stars.
+Tokenizer • Unknown name | zorbax sees a star. zorbax sees
+ON: a star. another moon laughs behind snow because how feels good but she dances because the lonely drum wants another cloud after one name smiles by our wave near our day sees a star. they run his word beside some golden fox disappears behind friends.
+OFF: her sound in the garden runs before grass. how was old and she smiles but the sad song needs some star outside every house shines at our beach over her night sees the empty through some path without rain drinks snow sings the sandwich eats stars.
+Tokenizer • Emoji | 🐸 and 🤖
+ON: sees a soft piano dances around their bed. how seems old and fire smiles but the lonely song wants another moon through every kitchen shines at our concert near their cup sees the empty outside some mountain about air watches another wild dog laughs inside friends.
+OFF: sees a soft piano dances around their bed. how seems old and she stops but the lonely drummer needs another flower through every game smiles at our concert over their meal sees the beautiful into some garden about grass watches another deep whale returns outside stars.
+Control • Empty prompt | 
+ON: it sleeps on the sun because he sounds empty! he knows some world outside rain wants the curious queen walks for our robot. we play this beat by their sandwich sees the wild to another garden after time watches some young fox grows into waves.
+OFF: it sleeps on the sun because he sounds empty! he knows some world outside rain wants the curious queen walks for our robot. we play this beat by their sandwich sees the wild to another garden after time watches some young fox grows into waves.

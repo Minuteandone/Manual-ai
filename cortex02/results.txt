@@ -1,0 +1,88 @@
+ON {
+  same: 1013,
+  total: 13248,
+  pct: '7.65',
+  rep: 0,
+  at21: { position: 21, word: '.', count: 11 },
+  peak: { position: 12, word: '.', count: 16 }
+}
+OFF {
+  same: 967,
+  total: 13248,
+  pct: '7.30',
+  rep: 0,
+  at21: { position: 21, word: '.', count: 9 },
+  peak: { position: 35, word: '.', count: 12 }
+}
+Original • Recall | the frog sees rain. the monster hears moon. the frog sees
+ON: rain. the robot works beside that idea on our drum. fwog dances across silence while it plays songs. they play music under songs so the loud stage dances outside the beat. he plays silence from fwog with another sound but cybop sings songs near
+OFF: some moon across birds. they sing songs on fwog outside cybop but you smile from cats over this forest. she makes his fish, pip hears music and fwog sings the stage if every whale swims by water to a ship. fwog dances so he
+Original • Agreement | the dogs beside the moon
+ON: run while we go and you follow waves on cats around birds. they fall by fishers from their planet. you follow cats over monsters, the cold sky shines through the astronaut. another bird flies by birds with this planet but they shine so i
+OFF: run while we go and you follow waves on cats around birds. they fall by fishers from their planet. you follow cats over monsters, the cold sky shines through the astronaut. another bird flies by birds with this planet but they shine so i
+Original • Free writing | fwog and cybop
+ON: play songs because cybop dances but fwog sings music and fwog plays silence if cybop hears songs into fwog. trees sing music and fwog dances, this loud beat sings silence singer while cybop hears songs and fwog plays music melody but fwog dances if pip sings
+OFF: play songs because cybop dances but fwog sings music and fwog plays silence if cybop hears songs into fwog. trees sing music and fwog dances, this loud beat sings silence singer while cybop hears songs and fwog plays music melody but fwog dances if pip sings
+Agreement • Singular | the dog beside the moon
+ON: catches stars. birds shine near one light on that star. you shine around fwog and this bird shines never inside dogs over birds. cats make the mountain across frogs in people. his bird flies by birds with their planet about stars. children fly
+OFF: catches stars. birds shine near one light on that star. you shine around fwog and this bird shines never inside dogs over birds. cats make the mountain across frogs in people. his bird flies by birds with their planet about stars. children fly
+Agreement • Reversed pair | cybop and fwog
+ON: play songs because cybop dances but fwog sings music and fwog plays silence if cybop hears songs into fwog. trees sing music and fwog dances, this loud beat sings silence singer while cybop hears songs and fwog plays music melody but fwog dances if pip sings
+OFF: play songs because cybop dances but fwog sings music and fwog plays silence if cybop hears songs into fwog. trees sing music and fwog dances, this loud beat sings silence singer while cybop hears songs and fwog plays music melody but fwog dances if pip sings
+Agreement • Nested | the bird behind the cats near the trees
+ON: flies and cats walk without dogs near trees with frogs. birds shine before stars from birds by cats. here inside one bird flies slowly across the cat. dogs run in cats, wind follows cats from dogs with fwog. frogs walk before trees near
+OFF: flies and cats walk without dogs near trees with frogs. birds shine before stars from birds by cats. here inside one bird flies slowly across the cat. dogs run in cats, wind follows cats from dogs with fwog. frogs walk before trees near
+Agreement • Plural | the birds behind the cat near the tree
+ON: fly when pip grows about dogs behind trees with cats. birds shine around stars from birds over frogs. what was the bird outside trees? a cat walks and frogs see birds if i follow cats from dogs with our rabbit. fwog carries trees near
+OFF: fly when pip grows about dogs behind trees with cats. birds shine around stars from birds over frogs. what was the bird outside trees? a cat walks and frogs see birds if i follow cats from dogs with our rabbit. fwog carries trees near
+Recall • Swap | the frog sees moon. the monster hears rain. the frog sees
+ON: moon. the phone walks beside every apple on this fish. fwog dances across silence while it sings songs. they play music under songs so the loud stage dances outside the beat. he plays silence from fwog with one sound but cybop sings songs near
+OFF: some moon across birds. they sing songs on fwog outside cybop but you smile from cats over this garden. she plays music under songs, the loud stage dances through the beat. it plays silence from fwog with every sound but cybop sings songs near
+Recall • Same verb | the frog sees rain. the monster sees moon. the frog sees
+ON: rain. the world shines over every light on this sky. i shine around our rocket by every planet. she sings silence from monsters if the soft sun shines inside the cloud. her bird flies by wind on a planet around stars. reed watches
+OFF: his moon through fishers. he builds robots on a bell when you shine around our machine by their cloud. she plays silence from monsters. the fast astronaut shines inside the rocket. her whale swims by another bird on air about rain. dogs run
+Recall • Correction | the cat likes milk. the cat likes water. the cat likes
+ON: water. the boat swims over every forest on this fish. we walk around cats across dogs from cats. you open his dog so fwog hears music after birds before the sound. that dog drinks milk by my cat and we dance through songs near
+OFF: one bear through birds. you open stars on their dog when they walk around cats. another dog walks always behind cats from dogs. fwog hears music after birds before the piano. that cat follows cats by their dog around dogs. they say that
+Recall • Distance | the robot plays piano. the sun shines over the river. a little bird sings in the tree. the robot plays
+ON: piano. the blanket sleeps behind that heart with their stage. they dance while i smile from another screen. we make our band, cybop hears music but fwog sings his keyboard if milk eats tea over that bright drummer when we shine and alex catches
+OFF: music when fwog dances across cybop near songs with silence but fwog sings music when she dances by cybop. there through a song hears songs, the loud flower smiles into the keyboard. she plays music over fwog with silence when cybop dances without songs for
+Recall • Loop | the drum plays the beat. the drum plays the beat. the drum
+ON: plays songs but cybop dances and fwog sings music beat voice keyboard sound stage silence band melody song drum keyboard, cybop hears songs sing songs, he plays silence if fwog hears music so cybop sings silence stage piano drummer band beat melody keyboard sound hears songs
+OFF: plays songs but cybop dances and fwog sings music beat voice keyboard sound stage silence band melody song drum keyboard, cybop hears songs sing songs, he plays silence if fwog hears music so cybop sings silence stage piano drummer band beat melody keyboard sound hears songs
+Meaning • Ocean | deep under the sea a whale can
+ON: swim but i think fishers beside every question with our fish. i swim around water when their whale swims never inside rain beside water. fishers find the ship across frogs in friends. his whale swims by water with rain but i swim into robots inside
+OFF: swim but i think fishers beside every question with our fish. i swim around water when their whale swims never inside rain beside water. fishers find the ship across frogs in friends. his whale swims by water with rain but i swim into robots inside
+Meaning • Sky | high above the clouds a bird can
+ON: fly but i think birds beside a banana with my whale. you shine around another cloud by cats. what was the bird behind trees? the bright moon shines behind the astronaut. our bird flies by birds with my planet and we fly when home
+OFF: fly but i think birds beside a banana with my whale. you shine around another cloud by cats. what was the bird behind trees? the bright moon shines behind the astronaut. our bird flies by birds with my planet and we fly when home
+Meaning • Negation | the fish can swim but it can not
+ON: shine across water. we swim at dogs on every fish. i dance around their river by this ship. he has his whale so fwog hears music after birds before the ship. her fish swims by water with their boat across rain. cats swim
+OFF: shine across water. we swim at dogs on every fish. i dance around their river by this ship. he has his whale so fwog hears music after birds before the ship. her fish swims by water with their boat across rain. cats swim
+Question • Why | why is the moon
+ON: dark rocket? where was your star? the sun flies without stars. what is one sky over air? you fly by one light. the bright moon shines inside the rocket. their star flies by stars with a planet if they fly when he
+OFF: dark rocket? where was your star? the sun flies without stars. what is one sky over air? you fly by one light. the bright moon shines inside the rocket. their star flies by stars with a planet if they fly when he
+Question • Where | where is my
+ON: girl? you think another name from friends without a word. we smile while one idea knows a secret. you know my story, where is the question? you see time if her child walks from your blue whale. you smile and who is
+OFF: girl? you think another name from friends without a word. we smile while one idea knows a secret. you know my story, where is the question? you see time if her child walks from your blue whale. you smile and who is
+Story • Mystery | the door opens but the room is empty.
+ON: a blanket sleeps if he closes another chair with their bed. every window sleeps by home. a door sleeps into the room because maya smiles in the chair. some old blanket sleeps to every bed. his piano plays songs across some kitchen. my
+OFF: a blanket sleeps if he closes another chair with their bed. every window sleeps by home. a door sleeps into the room because maya smiles in the chair. some old blanket sleeps to every bed. his piano plays songs across some kitchen. my
+Story • Music | fwog hears a strange song. cybop
+ON: plays songs but cybop dances and fwog sings music beat voice keyboard sound stage silence band melody song drum keyboard, cybop hears songs sing songs, fwog plays silence if cybop hears music so fwog sings silence beat piano drummer band stage melody keyboard sound hears songs
+OFF: plays songs but cybop dances and fwog sings music beat voice keyboard sound stage silence band melody song drum keyboard, cybop hears songs sing songs, fwog plays silence if cybop hears music so fwog sings silence beat piano drummer band stage melody keyboard sound hears songs
+Story • Machines | the robot finds a broken keyboard and
+ON: we run because pip works and she disappears with her screen. they open machines and cybop plays silence if how was the screen broken machines? a beat dances, they see songs, it builds machines and you play music when fwog sings silence. we
+OFF: we run because pip works and she disappears with her screen. they open machines and cybop plays silence if how was the screen broken machines? a beat dances, they see songs, it builds machines and you play music when fwog sings silence. we
+Story • Slow car | the slow car sounds
+ON: slow. i go but every motor works on a train. i walk while your car builds this train. he watches a motor. they need the car when i see some train at my rocket. their ship builds machines across another train. our
+OFF: slow. i go but every motor works on a train. i walk while your car builds this train. he watches a motor. they need the car when i see some train at my rocket. their ship builds machines across another train. our
+Tokenizer • Unknown name | zorbax sees a star. zorbax sees
+ON: a star. they shine beside your light on his sun. she shines about her astronaut by that rocket! she builds your sun, they see the rocket but she sees pip so my drum plays silence from the silent star. you shine if another
+OFF: a sandwich for children. he closes stars on a moon. i shine across your night from his astronaut! she opens my star, they see the rocket but she sees fwog so my child sleeps by her wild bird. she shines through stars over
+Tokenizer • Emoji | 🐸 and 🤖
+ON: motor works around robots. he builds machines on a machine. i walk while their blanket opens my door. she sings silence near robots. the slow phone works into the car. her voice plays music beside a singer. i dance and alex gives
+OFF: motor works around robots. he builds machines on a machine. i walk while their blanket opens my door. she sings silence near robots. the slow phone works into the car. her voice plays music beside a singer. i dance and alex gives
+Control • Empty prompt | 
+ON: her thought remembers friends. it wants fishers on a beat. i smile while their secret knows my idea. she wants my woman, they like the question if she sees space. my friend smiles from their cold boy. he flies after stars before
+OFF: her thought remembers friends. it wants fishers on a beat. i smile while their secret knows my idea. she wants my woman, they like the question if she sees space. my friend smiles from their cold boy. he flies after stars before

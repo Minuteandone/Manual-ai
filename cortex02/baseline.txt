@@ -1,0 +1,88 @@
+ON {
+  same: 1044,
+  total: 13248,
+  pct: '7.88',
+  rep: 28,
+  at21: { position: 21, word: 'works', count: 13 },
+  peak: { position: 21, word: 'works', count: 13 }
+}
+OFF {
+  same: 2658,
+  total: 13248,
+  pct: '20.06',
+  rep: 0,
+  at21: { position: 21, word: 'works', count: 23 },
+  peak: { position: 21, word: 'works', count: 23 }
+}
+Original • Recall | the frog sees rain. the monster hears moon. the frog sees
+ON: rain. the frog sees rain. the frog sees rain. the forest will open frogs follow our screen. the frog sees rain. the frog sees rain. the big room might take his bear from our deep whale sleeps before rain. the frog
+OFF: a window about fishers if he eats stars know a piano. i dance cybop from fwog plays his machine works after the drum beside monsters. the slow car sounds blue cybop but songs know your band under her broken singer shines after another keyboard. milk
+Original • Agreement | the dogs beside the moon
+ON: build pip smile fishers start our fish. the lake walks but you walk you follow it path from another machines returns at a drum! cats hear the moon when i see bread. her bear flies from your broken dragon feels green but you be my
+OFF: build pip smile fishers start our fish. the whale dances but you dance maya from fwog plays her telescope works for a queen behind monsters. the slow car sounds green in tea. her boy runs from your broken queen feels blue but you be my
+Original • Free writing | fwog and cybop
+ON: sings songs sing monsters dance fwog and cybop hears every drum. i close fwog and cybop catches your keyboard? i play their band. robots hear the stage because you see cybop. our drummer writes her guitar in the road gives silence waits quietly over
+OFF: sings songs sing monsters dance fwog over birds dances near this sun, we wait a train over your motor works across the guitar through monsters. the slow car sounds bright they fall children sing her song over his broken drummer dances about silence. monsters play
+Agreement • Singular | the dog beside the moon
+ON: reads you flies. we have a light in the moon waits without another name under bread sings his blanket works without a drum outside monsters. the golden door can swim the moon if this teacher sleeps from her red boy seems bright when i be your
+OFF: reads you flies. we have a light in the stage stops without another question under milk plays his chair works without a song outside monsters. the loud keyboard sounds blue need fwog if our man tells your band on the rocket swims but you be our
+Agreement • Reversed pair | cybop and fwog
+ON: sings songs sing monsters dance fwog over birds dances near this star, we wait a train over your motor works across the guitar through monsters. the slow car sounds bright they fall children sing her song over his broken drummer dances about silence. monsters play
+OFF: sings songs sing monsters dance fwog over birds dances near this star, we wait a train over your motor works across the guitar through monsters. the slow car sounds bright they fall children sing her song over his broken drummer dances about silence. monsters play
+Agreement • Nested | the bird behind the cats near the trees
+ON: read cybop run people fall our dragon. the bird behind the astronaut dances, air so rain flies when away after a sound near the banana hears a computer returns about the astronaut. that man flies from our beautiful bear seems green but you be your
+OFF: read cybop run people fall our dragon. the fox falls when you smile pip under alex writes your bed works for a king behind robots. the slow game can swim the table if their bear flies from her wild bird feels blue when you be your
+Agreement • Plural | the birds behind the cat near the tree
+ON: builds sam from dogs. he carries people remember a band because i smile home over silence plays my kitchen works for the cat near the night hears a game starts about the blanket. this child gives our drum on the tree runs and you be her
+OFF: builds sam from dogs. he carries people remember a band because i smile home over silence plays my kitchen works for the drummer inside monsters. the loud keyboard sounds blue fishers fall children sing her song over his empty man shines for some world. silence
+Recall • Swap | the frog sees moon. the monster hears rain. the frog sees
+ON: moon. the frog sees pip by waves grows by our table and we start a book from your bed works without the frog sees robots at the frog walk dogs swim the mountain. the frog sees moon. the frog sees pip and you be our
+OFF: a table about fishers if he drinks stars know a piano. i dance cybop from fwog plays his machine works after the drum beside monsters. the slow car sounds blue cybop but songs know your band under her broken singer shines after another keyboard. milk
+Recall • Same verb | the frog sees rain. the monster sees moon. the frog sees
+ON: rain. the frog sees another fish so a whale flies when you shine reed under pip reads your keyboard works for the frog sees children at the frog fly dogs swim the flower. the frog sees rain. the frog sees another star across waves over
+OFF: a blanket about birds if he eats friends want a drummer. i walk food from bread writes my question works after the guitar behind monsters. the loud motor sounds golden in milk. her king runs from your green bear was red but you be my
+Recall • Correction | the cat likes milk. the cat likes water. the cat likes
+ON: every secret about birds when he closes people need a queen. the cat likes some answer by his word works after a sailor beside robots. the cat likes frogs smile the cat into my mouse opens their child knows a door and we sleep songs close
+OFF: a secret about fishers when he closes friends want a piano. i smile home from love knows my answer works after the drum beside monsters. the afraid secret feels broken in bread. her friend finds your piano on the table carries another room grows near
+Recall • Distance | the robot plays piano. the sun shines over the river. a little bird sings in the tree. the robot plays
+ON: one story about birds if he catches stars know a little bird sings love. the robot plays one clock. the student dances from monsters. the blue car sounds green in the phone to his song sings our broken singer dances without music. a little
+OFF: a story about fishers if he catches waves know a echo. i walk tea from space writes my window works after the sound beside monsters. the loud keyboard sounds green eat i go a singer from our guitar hears the path runs but you say our
+Recall • Loop | the drum plays the beat. the drum plays the beat. the drum
+ON: plays the drum without cybop sings every sandwich hears their guitar dances, fwog. the beat sings another sea. the drum plays the robot when a loud flower sounds bright shadow when songs hear this song over our deep student shines for another garden. the
+OFF: sings songs read monsters dance music by birds dances under her computer but we stop a house from my car works about the drum inside monsters. the loud world sounds blue it was silent to his song beside her empty student shines for some rocket. silence
+Meaning • Ocean | deep under the sea a whale can
+ON: follow reed if fishers fall our fish. the sea eats they swim rain because another game swims from fire? she catches my drummer. birds hear the sea. i see milk if his monster swims from your broken rabbit seems red but you be my
+OFF: follow reed if fishers fall our fish. the whale swims but you dance sam from fwog plays his astronaut works for a queen behind monsters. the fast train sounds red in love. her friend carries your drum on the robot runs and you say our
+Meaning • Sky | high above the clouds a bird can
+ON: read it wait cats about her mouse say the whale catch maya when we laugh your dream over my word works across a bird can be cats like the star. i see milk if her dragon flies from his beautiful rabbit feels green when you be my
+OFF: read it wait cats about her mouse say the fish catch maya when we laugh your dream over my word works across a king through robots. the afraid dream seems golden in grass. her child runs from your green dragon feels red but i be my
+Meaning • Negation | the fish can swim but it can not
+ON: blue window is tired. he follows friends want a ocean because i wait love under wind takes a name works for the fish can not start the fish. frogs swim the fish after my whale follows our boy needs a computer and we dance robots drink
+OFF: blue window is tired. he follows friends want a ocean because i wait love under wind takes a name works for the singer inside monsters. the quiet car sounds red in love. her woman runs from your blue friend feels dark but i say my
+Question • Why | why is the moon
+ON: inside space flies? we sleep a light on the moon waits around rain. snow will open his kitchen. she watches my voice, frogs hear the moon if i see space. his student flies from your beautiful boy seems blue but i be my
+OFF: inside space flies? we sleep a light on the tree returns around another name near love knows his dream works without a drum outside monsters. the afraid secret seems red in fire. her man swims from your blue friend feels green but i say my
+Question • Where | where is my
+ON: man? she should fall her bear, the fox returns. you smile fwog from maya sings your phone works after a guitar behind monsters. the loud keyboard sounds green cybop but songs want your band under his empty man dances for another road. silence
+OFF: man? she should fall her bear, the fox returns. you smile fwog from maya sings your phone works after a guitar behind monsters. the loud keyboard sounds green cybop but songs want your band under his empty man dances for another road. silence
+Story • Mystery | the door opens but the room is empty.
+ON: their answer is empty. he closes children take a sea because i dance home from fire sings my window works for the room is empty. the boat was ready without the door opens this girl over his guitar wants the room walks and you say our
+OFF: their answer is curious but he opens people know a sea. i smile food from time takes a dream works after the melody behind monsters. the quiet bed can have the name if their girl swims from his blue friend feels bright while you say your
+Story • Music | fwog hears a strange song. cybop
+ON: sings songs sing monsters dance fwog behind birds dances under their rocket because they wait a strange song. cybop by some dragon sings their silence stops in the rocket. cybop sees fwog around a strange song sings this deep monster dances about silence. cybop dances
+OFF: sings songs sing monsters dance fwog by birds shines from her keyboard because fwog sounds loud. music plays cybop. you take your band, robots hear the stage if you see cybop. our drummer sings one drum in the sea has space by monsters beside
+Story • Machines | the robot finds a broken keyboard and
+ON: some kitchen is tired. he opens waves know a broken keyboard and they laugh a broken keyboard and cybop inside every singer sings his love returns in the robot by one small night grows at a broken keyboard and your deep car works. we say his
+OFF: some kitchen is tired. he opens waves know a ocean because i smile home under silence plays my window works for the guitar inside monsters. the loud keyboard sounds blue cybop but songs want your song over his broken drummer shines for some robot. love
+Story • Slow car | the slow car sounds
+ON: slow car sounds silent. she watches machines find a boat because you fall food under time follows a game works for the slow car sounds silent in the slow car sounds a train. this voice drinks our echo on the slow car walks if why was
+OFF: slow. i go another sky at stars flies from my blanket but you start a name from a chair works about the piano outside monsters. the loud motor sounds green in tea. our singer eats his piano on the keyboard carries space on robots beside
+Tokenizer • Unknown name | zorbax sees a star. zorbax sees
+ON: a star. monsters smile their friend so the girl smiles so i smile she dream, every drummer sounds too take a star. what should see the bed while i hear he. another woman sleeps from your bright student feels blue but you be my
+OFF: a meal across alex waits into the shadow on his melody stops and you laugh my idea from your name works around the band outside monsters. the quiet train sounds red in space. her sailor swims from your green girl feels blue but i be my
+Tokenizer • Emoji | 🐸 and 🤖
+ON: motor looks broken. we give a moment in the sea starts without another secret under love knows your answer works without a song outside monsters. the afraid dream seems red in fire. her man swims from your blue friend feels green but i be a
+OFF: motor looks broken. we give a moment in the sea starts without another secret under love knows your answer works without a song outside monsters. the afraid dream seems red in fire. her man swims from your blue friend feels green but i be a
+Control • Empty prompt | 
+ON: their apple laughs. we drink a shadow on the concert smiles without another thought under tea finds his secret works for a band inside monsters. the afraid dream seems golden in silence. her king runs from your dark sailor feels green but i be my
+OFF: their apple laughs. we drink a shadow on the concert smiles without another thought under tea finds his secret works for a band inside monsters. the afraid dream seems golden in silence. her king runs from your dark sailor feels green but i be my
