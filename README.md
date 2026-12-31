@@ -2,10 +2,11 @@
 
 [Open the lab](https://minuteandone.github.io/Manual-ai/) · [Download all sources](https://github.com/Minuteandone/Manual-ai/archive/refs/heads/main.zip)
 
-Three neural models with hand-set weights and a symbolic prototype. No training runs, external APIs or dependencies. Open any HTML file directly to run offline.
+Four neural models with hand-set weights and a symbolic prototype. No training runs, external APIs or dependencies. Open any HTML file directly to run offline.
 
 | Demo | Experiment | Test from inside its directory |
 | --- | --- | --- |
+| [Cortex](cortex/Cortex.html) | Structured decoder with associative recall | `node test.js` and `node samples.js` |
 | [Reed](reed/Reed.html) | Two causal attention blocks for continuous text. Try bypassing both. | `node test.js` |
 | [Quill](quill/Quill.html) | Topic-conditioned sentence generation with strong grammar constraints | `node test.js` |
 | [Mirror](mirror/Mirror.html) | Reverse up to 32 Unicode code points with positional attention | `node tests.js` and `node probes.js` |

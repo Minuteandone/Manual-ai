@@ -1,0 +1,256 @@
+// Cortex 0.1. Fixed, structured decoder. All parameters below are hand-set.
+const config={layers:12,heads:12,width:768,ff:3072,context:512,vocab:40000}
+const words=['<bos>'],lex=[{r:0,t:[],b:-60}],ids=new Map()
+const topics='sound sea sky machine animal home food nature mind time light move'.split(' ')
+const roles='start det adj noun mass single many trans action bare cop modal pre join stop question adv neg name plural'.split(' ')
+function add(r,s,b=0){
+ for(const a of s.split(' ')){
+  const [w,...ts]=a.split(':')
+  if(ids.has(w))throw Error(w)
+  ids.set(w,words.length);words.push(w)
+  lex.push({r:roles.indexOf(r),t:ts.map(t=>topics.indexOf(t)),b})
+ }
+}
+add('det','the',1.7);add('det','a',1);add('det','my your his her our their this that every one some another')
+add('adj','small little big old new good bad long short great strange funny happy:mind sad:mind lonely:mind afraid:mind quiet:sound loud:sound slow:move fast:move soft:sound warm:home cold:sea dark:light bright:light blue:sea green:nature red golden:light broken:machine empty beautiful wild:animal deep:sea wet:sea sweet:food young:time ready:move late:time silent:sound tired:mind curious:mind hungry:food')
+add('noun','frog:animal:sea cat:animal:home dog:animal:home bird:animal:sky whale:animal:sea fish:animal:sea mouse:animal:home fox:animal:nature rabbit:animal:nature monster:animal:sound dragon:animal:sky bear:animal:nature child:home friend:mind boy girl man woman king queen teacher student sailor:sea singer:sound drummer:sound band:sound song:sound drum:sound guitar:sound piano:sound:home voice:sound sound:sound bell:sound echo:sound melody:sound beat:sound concert:sound stage:sound')
+add('noun','ocean:sea sea:sea beach:sea boat:sea:move ship:sea:move wave:sea island:sea river:sea:nature lake:sea:nature rock:nature tree:nature leaf:nature flower:nature garden:nature:home forest:nature mountain:nature road:move path:move sky:sky star:sky:light sun:sky:light moon:sky:light planet:sky rocket:sky:machine cloud:sky astronaut:sky world:sky alien:sky telescope:sky')
+add('noun','robot:machine computer:machine machine:machine screen:machine:light keyboard:machine:sound motor:machine:move train:machine:move car:machine:move phone:machine game:machine clock:machine:time house:home room:home bed:home kitchen:home table:home window:home door:home chair:home blanket:home book:home story:mind word:mind name:mind question:mind answer:mind dream:mind secret:mind idea:mind thought:mind heart:mind apple:food banana:food cake:food sandwich:food meal:food cup:food day:time night:time morning:time year:time minute:time moment:time light:light shadow:light')
+add('mass','water:sea rain:sea:sky snow:sky wind:sky air:sky fire:light grass:nature music:sound silence:sound space:sky time:time love:mind bread:food milk:food tea:food coffee:food food:food home:home')
+add('single','it he she',1);add('many','i you we they',1)
+add('name','fwog:animal:sound cybop:sound:machine pip:animal sam alex maya reed')
+add('plural','frogs:animal cats:animal dogs:animal birds:animal fishers:sea children:home people friends:mind stars:sky waves:sea songs:sound machines:machine robots:machine monsters:sound trees:nature')
+add('trans','sees:light hears:sound loves:mind likes:mind wants:mind needs knows:mind remembers:mind finds takes brings makes plays:sound sings:sound writes reads builds:machine opens:home closes:home follows:move watches catches:move eats:food drinks:food carries:move tells gives has')
+add('action','runs:move swims:sea sleeps:home flies:sky shines:light dances:sound walks:move smiles:mind waits stops falls:move starts laughs:mind returns:move disappears grows:nature works:machine')
+add('bare','see:light hear:sound like:mind want:mind need know:mind remember:mind find take bring make play:sound sing:sound write read build:machine open:home close:home follow:move watch catch:move eat:food drink:food carry:move tell give have run:move swim:sea sleep:home fly:sky shine:light dance:sound walk:move smile:mind wait stop fall:move start laugh:mind return:move go:move think:mind say be')
+add('cop','is was',1.1);add('cop','feels:mind seems looks sounds:sound')
+add('modal','can will could might should would')
+add('pre','in on with to at by from',.7);add('pre','under over near beside behind inside outside through into before:time after:time for without about around across')
+add('join','and but',1);add('join','because while when if so ,')
+add('stop','.',2.7);add('stop','!',-.6);add('stop','?',0)
+add('question','why what how where who')
+add('adv','now:time again here there today:time tomorrow:time away:move together slowly:move quietly:sound sometimes always never still')
+add('neg','not really very almost too')
+add('cop','are were am')
+const core=words.length
+// Byte fallback, plus direct UTF-8 scalar tokens. These carry identity only.
+const enc=new TextEncoder(),dec=new TextDecoder('utf-8',{ignoreBOM:true})
+for(let i=0;i<256;i++)words.push('<'+i.toString(16).padStart(2,'0')+'>')
+for(let cp=128;words.length<40000;cp++){
+ const c=String.fromCodePoint(cp);ids.set(c,words.length);words.push(c)
+}
+function encode(s){
+ const out=[]
+ for(const w of s.match(/[a-zA-Z]+|./gsu)||[]){
+  if(ids.has(w))out.push(ids.get(w))
+  else for(const b of enc.encode(w))out.push(core+b)
+ }
+ return out
+}
+function decode(a){
+ const bytes=[]
+ for(const i of a)if(i>=core&&i<core+256)bytes.push(i-core);else if(i)bytes.push(...enc.encode(words[i]))
+ return dec.decode(Uint8Array.from(bytes))
+}
+// Generation normalizes spacing and case. Preserve raw codec for round trips.
+function promptIds(s){return encode(s.toLowerCase().replace(/\s+/g,' ')).filter(i=>i!==core+32).slice(-511)}
+// Structure of the residual stream: 12 groups of 64 coordinates.
+// 0 token, 1 previous token, 2 associative recall, 3..11 contextual features.
+// Per group: 32 signed identity coordinates, 20 lexical features and 12 topics.
+const zeros=n=>new Float64Array(n)
+const codes=new Int8Array(40000*32)
+for(let i=0;i<40000;i++){
+ let v=Math.imul(i+1,0x9e3779b1)
+ v=Math.imul(v^(v>>>16),0x7feb352d);v=Math.imul(v^(v>>>15),0x846ca68b);v^=v>>>16
+ for(let j=0;j<32;j++)codes[i*32+j]=1-2*((v>>>j)&1)
+}
+const positions=Array.from({length:512},(_,i)=>[1,i,i*i])
+const gelu=x=>.5*x*(1+Math.tanh(.79788456*(x+.044715*x*x*x)))
+// Factorized 768 -> 3072 -> 768 FFN. Each channel uses a signed
+// identity pair plus two soft threshold units. Context channels mix
+// the corresponding channel of their neighbor before thresholding.
+function ff(x,layer){
+ const out=x.slice()
+ for(let i=0;i<768;i++){
+  if(i===192)continue
+  const a=x[i],v=a+(i>=192?.12*x[i<704?i+64:192+i%64]:0)
+  if(!v&&!a)continue
+  const gain=.025+layer*.001
+  out[i]+=gain*(gelu(v)-gelu(-v)-gelu(3*v-2)/3+gelu(-3*v-2)/3)
+ }
+ // In the final FFN repurpose otherwise inactive units by contextual conjunctions.
+ if(layer===11){
+  const nominal=x[35]+x[36]+x[50]+x[51]+x[34]
+  const predicate=x[103]+x[104]+x[105]+x[106]+x[108]
+  // Select the earlier number signal only after a prepositional object.
+  const gate=x[705]+x[35]+x[36]+x[37]+x[38]+x[50]+x[51]-2.18
+  out[706]=gelu(4*(gate+x[704]))-gelu(4*(gate-x[704]))
+  out[193]=gelu(3*(nominal+predicate/14-1.58))
+  out[195]=gelu(3*(nominal+(x[263]+x[264]+x[265]+x[266]+x[268])-1.62))
+  out[196]=gelu(3*(x[34]+x[106]/14-1.58))
+  out[194]=gelu(3*(x[35]+x[36]+x[50]+x[51]+x[97]/14-1.6))
+ }
+ return out
+}
+function softmax(a){
+ let m=-Infinity,s=0;for(const v of a)m=Math.max(m,v)
+ for(let j=0;j<a.length;j++)s+=a[j]=Math.exp(a[j]-m)
+ for(let j=0;j<a.length;j++)a[j]/=s
+ return a
+}
+class Decoder{
+ constructor(recall=true){this.kv=Array.from({length:12},()=>[]);this.recall=recall}
+ step(id,generated=false){
+  const t=this.kv[0].length
+  if(t>=512)throw RangeError('512-token context full')
+  let x=zeros(768)
+  x.set(codes.subarray(id*32,id*32+32))
+  const e=lex[id]
+  if(e){x[32+e.r]=1;for(const j of e.t)x[52+j]=1}
+  x[127]=0; x[191]=0; x[192]=generated?1:0
+  const [one,p]=positions[t]
+  for(let l=0;l<12;l++){
+   const cache=this.kv[l];cache.push(x)
+   const z=x.slice()
+   for(let h=0;h<12;h++){
+    const a=zeros(t+1),offset=h*64
+    // Explicit sparse QK products, scaling folded into the coefficients.
+    // Head 0 passes a position-shifted lexical vector to group 1.
+    // Head 1 searches earlier predecessor codes and reads their successors.
+    for(let j=0;j<=t;j++){
+     const y=cache[j],u=positions[j]
+     if(h===0)a[j]=18*(2*(p-one)*u[1]-u[2])
+     else if(h===1){
+      let score=0
+      for(let k=0;k<32;k++)score+=x[k]*y[64+k]
+      a[j]=j===0?33:score/(l||1)+.002*(j-t)-24*y[192]
+     }else if(h===11){
+      // Prefer a recent preposition. Attend to sentence boundaries as reset signals.
+      a[j]=10*y[44]+12*(y[46]+y[45]+y[32])+1.4*(j-t)
+     }else{
+      const k=(h+l)%12
+      a[j]=(u[1]-p)*[2,.8,.35,.15,.06,.025,.01,.004,.002,.001][h-2]+
+       1.6*y[52+k]+.45*x[52+k]*y[52+k]+.25*y[32+(h+l)%20]
+     }
+    }
+    softmax(a)
+    // Linear V and O projections, fused. Head 2 mixes into group 3.
+    const dest=h===0?64:h===1?128:Math.max(192,offset)
+    const gain=h===0?1:h===1?(l&&this.recall?1/11:0):h<=3?1/24:1/12
+    if(!gain)continue
+    for(let j=0;j<=t;j++){
+     const s=gain*a[j],y=cache[j]
+     if(h===11&&l>0){
+      z[704]+=s*(y[102]+y[115]-y[99]-y[100]-y[101]-y[114])/(l*1.25)
+      z[705]+=s*y[44]
+     }
+     if(s<1e-12||(h===1&&j===0))continue
+     for(let k=h<2?0:32;k<64;k++)z[dest+k]+=s*y[k]
+     if(h===0)for(let k=0;k<20;k++)z[256+k]+=s*y[96+k]/90
+    }
+   }
+   x=ff(z,l)
+  }
+  return x
+ }
+}
+// Output projection. Each row is a word's preference for residual features.
+// Coefficients are soft votes. No sentence plans or post-generation rewriting.
+const W=lex.map(()=>zeros(768))
+function vote(src,tgt,gain){
+ for(const a of src.split(' '))for(const b of tgt.split(' ')){
+  const j=roles.indexOf(a)
+  if(j<0)throw Error(a)
+  for(let i=1;i<core;i++)if(roles[lex[i].r]===b)W[i][32+j]+=gain
+ }
+}
+vote('start stop join','det single many',6);vote('start stop join','name plural mass question',4.8)
+vote('start stop join','adv modal',3.2)
+vote('det','noun',5.6);vote('det','adj',5.45);vote('det','mass plural',4)
+vote('adj','noun',5.1);vote('adj','mass plural',3.8)
+vote('noun name single mass','action trans',5.4);vote('noun name single mass','cop modal',5.8)
+vote('many plural modal','bare',6.4);vote('many plural','modal',4.9)
+vote('trans pre bare','det',6.6);vote('trans pre bare','mass plural name',5)
+vote('trans bare','single many',4.1)
+vote('cop','adj',6.9);vote('cop','det',5.4);vote('cop','neg',5.7)
+vote('modal','neg',4.5);vote('neg','adj bare',5.4)
+vote('action adv','pre',5.6);vote('action','adv',5.1)
+vote('action adv','stop',5);vote('action adv','join',4.9)
+vote('question','modal cop',6.8);vote('question','single many',5)
+vote('noun mass name plural adj bare','stop',1.6)
+vote('noun mass name plural adj bare','pre join',2.4)
+for(let i=1;i<core;i++){
+ const w=words[i],r=roles[lex[i].r],row=W[i]
+ if(r==='bare')row[706]=2.3
+ if(r==='trans'||r==='action')row[706]=-2.3
+ if(r==='stop'||r==='join'||r==='pre')row[193]=r==='stop'?2.65:2.2
+ if(r==='stop'||r==='join'||r==='pre')row[194]=r==='stop'?.45:.4
+ if(r==='stop'||r==='join'||r==='pre')row[195]=r==='stop'?2.7:2.15
+ if(r==='noun'||r==='mass'||r==='plural')row[196]=-3
+ if(['action','trans','modal','cop'].includes(r)){row[193]=-1.7;row[195]=-1.3}
+ if(r==='stop'){for(const k of [0,1,7,10,11,12,13,14,15,17])row[32+k]=-5}
+ if(w==='?')row[47]=-6
+ if(['am','are','were','is','was'].includes(w)){
+  const sign=w==='am'?1:['are','were'].includes(w)?-1:0
+  for(let k=0;k<32;k++)row[k]=sign*.23*codes[ids.get('i')*32+k]
+ }
+ if(['am','are','were'].includes(w)){
+  row.fill(0,32,52);row[32+6]=w==='am'?0:6;row[51]=w==='am'?0:6
+ }
+ // Exact ID matches use an affine projection of the signed code.
+ for(const j of lex[i].t)for(let h=3;h<12;h++)row[64*h+52+j]=.47
+ for(const key of ['trans','pre','cop','bare','action']){
+  const k=32+roles.indexOf(key)
+  if(['stop','join','pre'].includes(r))row[64+k]=0
+  if(['trans','action','modal','cop'].includes(r))row[64+k]=key==='pre'?-.1:-.4
+ }
+ for(let h=3;h<12;h++){
+  const d=h*64
+  if(w==='?')row[d+47]=1.4
+  for(const f of [7,8,9,10]){
+   if(r==='stop')row[d+32+f]=.21
+   if(r==='join'||r==='pre')row[d+32+f]=.25
+   if(['trans','action','modal','cop'].includes(r))row[d+32+f]=-.55
+  }
+  if(r==='stop')row[d+46]=-1.1
+ }
+}
+function logits(x){
+ const a=zeros(40000)
+ // Output rows share an associative identity projection. Use lookup tables
+ // for four 8-bit chunks to score all vocabulary slots exactly.
+ const tables=Array.from({length:4},(_,k)=>{
+  const t=zeros(256)
+  for(let j=0;j<256;j++)for(let b=0;b<8;b++)t[j]+=(1-2*((j>>>b)&1))*x[128+k*8+b]*.235
+  return t
+ })
+ for(let i=0;i<40000;i++){
+  let s=i<core?lex[i].b:-18
+  for(let k=0;k<4;k++){
+   let v=0;for(let b=0;b<8;b++)v|=(codes[32*i+8*k+b]<0)<<b
+   s+=tables[k][v]
+  }
+  if(i<core)for(let k=32;k<768;k++)s+=W[i][k]*x[k]
+  a[i]=s
+ }
+ return a
+}
+function generate(s,seed=2763,temp=.8,n=24,recall=true){
+ const model=new Decoder(recall),input=promptIds(s),out=[],trace=[]
+ let x=model.step(0)
+ for(const i of input)x=model.step(i)
+ for(let j=0;j<Math.min(n,512-input.length);j++){
+  const a=logits(x)
+  out.slice(-18).forEach((i,k,v)=>a[i]-=(lex[i]?.t.length?4:1.5)*Math.exp((k-v.length+1)/8))
+  const p=softmax(a.map(y=>y/temp))
+  seed=(Math.imul(seed,1664525)+1013904223)>>>0
+  let u=seed/4294967296,i=0
+  while(i<p.length-1&&(u-=p[i])>0)i++
+  const top=[];for(let k=0;k<p.length;k++)if(top.length<5||p[k]>p[top[4]]){top.push(k);top.sort((a,b)=>p[b]-p[a]);if(top.length>5)top.pop()}
+  trace.push({i,prob:p[i],top:top.map(k=>[words[k],p[k]])})
+  out.push(i)
+  if(input.length+out.length<512&&j+1<n)x=model.step(i,true)
+ }
+ return {input,out,trace,text:out.map(i=>words[i]).join(' ').replace(/ ([.!?,])/g,'$1')}
+}
+if(typeof module!=='undefined')module.exports={generate,config,encode,decode,words,core,Decoder,logits,promptIds,ids}
