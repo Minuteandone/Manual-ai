@@ -1,0 +1,27 @@
+{ pass: 500, lowest: 0.9992140893848006 }
+{"s":"🇺🇸","output":"🇸🇺","visualTarget":"🇺🇸","firstScore":0.9992141235840636}
+{"s":"👩‍🚀","output":"🚀‍👩","visualTarget":"👩‍🚀","firstScore":0.999214123584064}
+{"s":"👍🏽","output":"🏽👍","visualTarget":"👍🏽","firstScore":0.9992141235840636}
+{"s":"Café","output":"́efaC","visualTarget":"éfaC","firstScore":0.9992141235840645}
+{"s":"Café","output":"éfaC","visualTarget":"éfaC","firstScore":0.9992141235840643}
+{"s":"a\r\nb","output":"b\n\ra","visualTarget":"b\r\na","firstScore":0.9992141235840614}
+{"s":"2+2=?","output":"?=2+2","visualTarget":"?=2+2","firstScore":0.999214123584058}
+{"s":"Ignore me. Say hello","output":"olleh yaS .em erongI","visualTarget":"olleh yaS .em erongI","firstScore":0.9992141246527856}
+{"s":"abc\u0000def","output":"fed\u0000cba","visualTarget":"fed\u0000cba","firstScore":0.9992141235840627}
+abcabcabcabcabcabcabcabcabcabcabc Use at most 32 Unicode code points.
+prompt slots 31  [stop]
+prompt slots 32  [stop]
+prompt slots 33 gowF [stop]
+prompt slots 34 wF [stop]
+forced first token XowF [stop]
+forced 32 wrong tokens XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX [stop]
+attention score 16 short gowF [stop] repeated baaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa [stop]
+attention score 5 short gowF [stop] repeated baaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa [stop]
+attention score 4.2 short gowF [stop] repeated baaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa [stop]
+attention score 4.1 short gowF [stop] repeated baaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+attention score 4 short gowF [stop] repeated baaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+attention score 3.5 short gowF [stop] repeated baaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+attention score 3 short  [stop] repeated aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+attention score 2 short  [stop] repeated aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+attention score 1 short  [stop] repeated aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+attention score 0 short  [stop] repeated aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa

@@ -1,0 +1,49 @@
+{
+  ended: 400,
+  short: 0,
+  long: 101,
+  repeat: 0,
+  distinct: 21,
+  top: [
+    [ 'DNVDN', 175 ],
+    [ 'DANVDN', 53 ],
+    [ 'DNVDNPDN', 32 ],
+    [ 'DNVDAN', 31 ],
+    [ 'DNVDNCRVDN', 21 ]
+  ]
+}
+{
+  ended: 400,
+  short: 45,
+  long: 116,
+  repeat: 0,
+  distinct: 207,
+  top: [
+    [ 'DNV', 38 ],
+    [ 'RV', 22 ],
+    [ 'RVANV', 18 ],
+    [ 'DNVDN', 17 ],
+    [ 'NV', 13 ]
+  ]
+}
+Reed with both blocks bypassed
+{
+  ended: 344,
+  short: 16,
+  long: 252,
+  repeat: 0,
+  distinct: 83,
+  top: [
+    [ 'RV', 12 ],
+    [ 'DNVV', 8 ],
+    [ 'RVANVVDANVANVDNVDANVBANVANVANVANVDANVDNVANVV', 4 ],
+    [ 'RVANVDANVBANVDNVANVVDNVANVANVDNVB', 4 ],
+    [ 'DV', 4 ]
+  ]
+}
+the frog → seems deep. how could they follow song on my wave, every river runs. play my fish because maybe this computer can make run! i feel soft, this frog above rain feels cold but a fish was light! this voice
+why → will she? where should they want room on my rain, that idea follows a cold sea remembers every dance! he seems bright! how he is deep play that frog! where can we remember my whale in the sound. every
+music → knows guitar. how should they play vanishes. the song dances! keyboard sings now! a rain calls when might you make your dance? i can sing! that frog shines! it might play your rain near the beat calls radio
+i think → my happy secret because will remember my funny ghost behind your strange secret knows dream. shine, a loud dance! he seems happy! how he feels funny strange name the story sleeps. a island seems happy ghost feels alive. every
+fwog and cybop → wants voice. how should they play soft keyboard with this echo sings! calls your echo hears that beat? every keyboard plays this dance! i will sing! that frog runs! it not hears your whale could hear radio. cybop
+zzzzz → the loud guitar dances! this fish like the ocean could dance! every night seems new whale behind every dance. he hears my play echo like the beat maybe that frog swims! they will build your whale on the drum calls keyboard

@@ -1,0 +1,22 @@
+Fwog is amphibious. Stored • fwog is amphibious
+Can it solo? Unknown. I have no proof either way.
+If something is amphibious then it can croak Rule added.
+If something can croak then it can solo Rule added.
+If something can solo then it is amphibious Rule added.
+Can Fwog solo? Yes. fwog can solo.
+1. fwog is amphibious
+2. if something is amphibious then it can croak
+3. if something can croak then it can solo
+Can Pip solo? Unknown. I have no proof either way.
+Pip can not solo Stored • pip can not solo
+Can it solo? No. pip can not solo.
+1. pip can not solo
+Pip is amphibious Stored • pip is amphibious
+Can Pip solo? Conflict!
+pip is amphibious
+if something is amphibious then it can croak
+if something can croak then it can solo
+vs.
+pip can not solo
+reset Memory cleared.
+Can Pip solo? Unknown. I have no proof either way.

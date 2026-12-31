@@ -1,0 +1,93 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Pip • Logic lab</title>
+<style>
+body{background:#112525;color:#edfff3;font:17px/1.5 system-ui;margin:5vh auto;padding:0 5%;max-width:720px}small,b{color:#aafa96}h1{margin:0;font-size:42px}button,input{font:inherit;padding:10px;border-radius:12px;border:none}button{background:#bafa89;color:#16332c;cursor:pointer}nav button{background:#284340;color:white;margin:3px;font-size:15px}form{display:flex;gap:8px}input{flex:1;min-width:0}section{height:38vh;overflow:auto;margin:16px 0}article,pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#203937;padding:12px;border-radius:12px;margin:8px 0}pre{font-size:14px}article.me{text-align:right;background:none;color:#bedad7}
+</style>
+<small>LOGIC LAB　 /　 OFFLINE</small><h1>🐸 Pip</h1>
+Use one-word names. Try the demo or type “help”. Memory lasts until reset or reload.
+<nav><button>Run demo</button><button>Memory</button><button>Reset</button></nav>
+<section aria-live=polite></section>
+<form><input aria-label=Message maxlength=500 placeholder="Can Fwog solo?" required><button>Send</button></form>
+<p><small>LAST INPUT　 /　 TOKEN ID + TEXT</small></p><pre>Waiting for input…</pre>
+<script>
+// Lossless tokenizer. IDs are local to this session.
+class Codec {
+  vocab=[]; ids=new Map()
+  encode(s){
+    return (s.match(/[\p{L}\p{M}\p{N}'’-]+|\s+|./gu)||[]).map(t=>{
+      if(!this.ids.has(t)) this.ids.set(t,this.vocab.push(t)-1)
+      return this.ids.get(t)
+    })
+  }
+  decode(ids){return ids.map(i=>this.vocab[i]).join('')}
+}
+class Brain {
+  codec=new Codec()
+  facts=new Map()
+  rules=new Map()
+  last=''
+  // Breadth-first forward chaining. Keep the shortest proof per conclusion.
+  infer(name){
+    const known=new Map()
+    const add=(key,path)=>{if(!known.has(key)) known.set(key,path)}
+    for(const [key,line] of this.facts.get(name)||[]) add(key,[line])
+    for(const [key,path] of known){
+      for(const [out,line] of this.rules.get(key)||[]) add(out,[...path,line])
+    }
+    return known
+  }
+  ask(raw){
+    const ids=this.codec.encode(raw)
+    this.tokens=ids.map(i=>[i,this.codec.vocab[i]])
+    const s=this.tokens.map(([,t])=>t.toLowerCase()).join('').trim().replace(/[.!?]+$/,'').replace(/\s+/g,' ')
+    const subject=x=>x==='it'?this.last:x
+    const prop=(verb,x)=> (verb==='can'?'can ':'is ')+x
+    let m
+    if(s==='reset'){this.facts.clear();this.rules.clear();this.last='';return 'Memory cleared.'}
+    if(s==='memory') return [...this.facts.values(),...this.rules.values()].flatMap(x=>[...x.values()]).join('\n')||'Empty.'
+    if(/^(hi|hey|hello|help)$/.test(s)) return 'Give me facts like “Pip is tiny” and rules like “If something is tiny then it can hide”. Ask “Can Pip hide?”'
+    if(m=s.match(/^if something (is|can) (.+?) then it (is|can) (.+)$/)){
+      const key=prop(m[1],m[2])
+      if(!this.rules.has(key)) this.rules.set(key,new Map())
+      this.rules.get(key).set(prop(m[3],m[4]),s)
+      return 'Rule added.'
+    }
+    if(m=s.match(/^(?:why )?(is|can) (\S+) (.+)$/)){
+      const name=subject(m[2]),key=prop(m[1],m[3])
+      if(!name)return 'Who is “it”?'
+      this.last=name
+      const known=this.infer(name)
+      const opposite=prop(m[1],m[3].startsWith('not ')?m[3].slice(4):'not '+m[3])
+      const yes=known.get(key),no=known.get(opposite)
+      if(yes&&no)return 'Conflict!\n'+yes.join('\n')+'\nvs.\n'+no.join('\n')
+      if(!yes&&!no)return 'Unknown. I have no proof either way.'
+      return (yes?'Yes. ':'No. ')+name+' '+(yes?key:opposite)+'.\n'+(yes||no).map((v,i)=>(i+1)+'. '+v).join('\n')
+    }
+    if(m=s.match(/^what do you know about (\S+)$/)){
+      const name=subject(m[1]); this.last=name
+      return [...this.infer(name).keys()].map(k=>name+' '+k+'.').join('\n')||'Nothing yet.'
+    }
+    if(m=s.match(/^(\S+) (is|can) (.+)$/)){
+      if(/^(who|what|where|when|why|how|if)$/.test(m[1])||raw.trim().endsWith('?'))return 'Try “Is Pip tiny?”'
+      const name=subject(m[1]),key=prop(m[2],m[3])
+      if(!name)return 'Who is “it”?'
+      this.last=name
+      if(!this.facts.has(name))this.facts.set(name,new Map())
+      this.facts.get(name).set(key,name+' '+key)
+      return 'Stored • '+name+' '+key
+    }
+    return 'I missed that. Type help for my grammar.'
+  }
+}
+if(typeof module!=='undefined')module.exports={Brain,Codec}
+const pip=new Brain(),log=document.querySelector('section'),field=document.querySelector('input')
+function send(q){
+ const reply=pip.ask(q)
+ if(q==='Reset')log.replaceChildren()
+ for(const [who,msg] of [['me',q],['pip',reply]]){
+ const el=document.createElement('article');el.className=who;el.textContent=msg;log.append(el)}
+ log.scrollTop=log.scrollHeight
+ document.querySelector('pre').textContent=pip.tokens.map(([id,t])=>id+' '+JSON.stringify(t)).join('   ')
+}
+document.querySelector('form').onsubmit=e=>{e.preventDefault();send(field.value);field.value=''}
+for(const btn of document.querySelectorAll('nav button'))btn.onclick=()=>btn.textContent==='Run demo'?['Fwog is amphibious','If something is amphibious then it can croak','If something can croak then it can solo','Can Fwog solo?'].forEach(send):send(btn.textContent)
+</script>
