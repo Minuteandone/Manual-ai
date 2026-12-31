@@ -1,0 +1,16 @@
+baseline ON 6.91% shared pairs 84 / 1770; longest 48 examples [ 3, 5 ] within repeats 1
+ Original 24: 7.65% 17 48
+baseline OFF 6.99% shared pairs 86 / 1770; longest 48 examples [ 3, 5 ] within repeats 1
+ Original 24: 7.30% 19 48
+results ON 5.51% shared pairs 52 / 1770; longest 14 examples [ 42, 43 ] within repeats 1
+ Original 24: 5.20% 9 12
+results OFF 5.27% shared pairs 45 / 1770; longest 14 examples [ 42, 43 ] within repeats 1
+ Original 24: 4.97% 5 8
+baseline-773 ON 6.11% shared pairs 73 / 1770; longest 48 examples [ 3, 5 ] within repeats 0
+ Original 24: 7.29% 12 48
+baseline-773 OFF 6.15% shared pairs 75 / 1770; longest 48 examples [ 3, 5 ] within repeats 1
+ Original 24: 7.22% 8 48
+results-773 ON 6.36% shared pairs 69 / 1770; longest 10 examples [ 40, 41 ] within repeats 2
+ Original 24: 7.28% 15 8
+results-773 OFF 5.99% shared pairs 61 / 1770; longest 10 examples [ 40, 41 ] within repeats 0
+ Original 24: 6.87% 9 6
