@@ -7,9 +7,14 @@
 <p>Start a sentence, or repeat a clue to see whether the model remembers the word that came next.</p>
 <textarea id="prompt" aria-label="Prompt" maxlength=2000 rows=3>the frog sees rain. the monster hears moon. the frog sees</textarea>
 <nav><button id="cue">Recall</button><button id="verb">Agreement</button><button id="story">Free writing</button></nav>
+<section><select id="examples" aria-label="Benchmark example" style="max-width:100%"></select><button id="next">Next example →</button></section>
 <section><label>Seed <input type=number id="seed" value=2763></label><label>Heat <input type=range id="heat" min=.2 max=1.2 step=.05 value=.8><output id="val">0.8</output></label><label>Tokens <select id="length"><option>1</option><option selected>12</option><option>24</option><option>48</option></select></label></section>
 <section><label><input type=checkbox id="recall" checked> Recall head</label><div><button id="random">New seed</button><button id="go">Generate →</button></div></section>
-<article><small id="status" role=status>Loading…</small><div id="passage"><span id="given"></span><span id="out"></span></div></article>
+<details style="margin:10px 0"><summary>Benchmark · compare recall on and off</summary>
+<p>Use the settings above for both runs. Each prompt starts fresh with the same seed. Choose 48 tokens for long continuations.</p>
+<button id="pair">Compare current</button><button id="all">Run all 24</button><button id="stop" disabled>Stop</button>
+<p id="progress" role=status></p><textarea id="report" aria-label="Paired results" rows=10 readonly></textarea><button id="copy">Copy results</button>
+</details><article><small id="status" role=status>Loading…</small><div id="passage"><span id="given"></span><span id="out"></span></div></article>
 <b>Inspect a generated token</b><p id="strip"></p><pre id="pick"></pre><div id="scores"></div>
 <details><summary>What did the tokenizer see?</summary><pre id="tokens"></pre><p>Generation lowercases the prompt and removes spaces after splitting words. The most recent 511 input tokens fit. Unfamiliar words become bytes. Only 379 entries have hand-written lexical features.</p></details>
 <p>12 blocks · 12 heads per block · 512 positions. Sparse, shared weights. Expect errors and loops. Your text stays on this device.</p>
@@ -312,6 +317,51 @@ el('go').onclick=run
 el('random').onclick=()=>{el('seed').value=Math.floor(Math.random()*4294967296);run()}
 el('heat').oninput=()=>el('val').textContent=el('heat').value
 el('recall').onchange=run
-for(const [k,p] of Object.entries({cue:el('prompt').value,verb:'the dogs beside the moon',story:'fwog and cybop'}))el(k).onclick=()=>{el('prompt').value=p;run()}
+const examples=[["Original • Recall","the frog sees rain. the monster hears moon. the frog sees"],["Original • Agreement","the dogs beside the moon"],["Original • Free writing","fwog and cybop"],["Agreement • Singular","the dog beside the moon"],["Agreement • Reversed pair","cybop and fwog"],["Agreement • Nested","the bird behind the cats near the trees"],["Agreement • Plural","the birds behind the cat near the tree"],["Recall • Swap","the frog sees moon. the monster hears rain. the frog sees"],["Recall • Same verb","the frog sees rain. the monster sees moon. the frog sees"],["Recall • Correction","the cat likes milk. the cat likes water. the cat likes"],["Recall • Distance","the robot plays piano. the sun shines over the river. a little bird sings in the tree. the robot plays"],["Recall • Loop","the drum plays the beat. the drum plays the beat. the drum"],["Meaning • Ocean","deep under the sea a whale can"],["Meaning • Sky","high above the clouds a bird can"],["Meaning • Negation","the fish can swim but it can not"],["Question • Why","why is the moon"],["Question • Where","where is my"],["Story • Mystery","the door opens but the room is empty."],["Story • Music","fwog hears a strange song. cybop"],["Story • Machines","the robot finds a broken keyboard and"],["Story • Slow car","the slow car sounds"],["Tokenizer • Unknown name","zorbax sees a star. zorbax sees"],["Tokenizer • Emoji","🐸 and 🤖"],["Control • Empty prompt",""]]
+const menu=el('examples')
+examples.forEach(([name],i)=>menu.add(new Option((i+1)+' · '+name,i)))
+function choose(i){menu.value=i;el('prompt').value=examples[i][1];run()}
+menu.onchange=()=>choose(+menu.value)
+el('next').onclick=()=>choose((+menu.value+1)%examples.length)
+;['cue','verb','story'].forEach((id,i)=>el(id).onclick=()=>choose(i))
+let batch
+function stopBatch(){
+ batch?.terminate();batch=null;el('stop').disabled=true
+}
+el('stop').onclick=()=>{stopBatch();el('progress').textContent='Stopped. Finished pairs are kept.'}
+function compare(all){
+ stopBatch()
+ const jobs=all?examples:[['Current prompt',el('prompt').value]]
+ const settings=[+el('seed').value,+el('heat').value,+el('length').value]
+ const url=URL.createObjectURL(new Blob([el('engine').textContent],{type:'text/javascript'}))
+ const w=batch=new Worker(url);URL.revokeObjectURL(url)
+ el('stop').disabled=false
+ const output=el('report')
+ output.value='Cortex 0.1 · Seed '+settings[0]+' · Heat '+settings[1]+' · Tokens '+settings[2]+'\n'
+ let i=0,on=true,first
+ function send(){
+ el('progress').textContent='Running '+(i+1)+' / '+jobs.length+' · recall '+(on?'on':'off')
+ w.postMessage([jobs[i][1],...settings,on])
+ }
+ w.onerror=()=>{stopBatch();el('progress').textContent='Worker failed. Try again in a browser.'}
+ w.onmessage=({data:r})=>{
+ if(batch!==w)return
+ if(on){first=r;on=false;send();return}
+ const [name,p]=jobs[i]
+ const diff=first.steps.findIndex((t,j)=>t.i!==r.steps[j].i)
+ output.value+='\n'+(i+1)+' · '+name+'\nPrompt: '+(p||'(empty)')+'\nON: '+first.text+'\nOFF: '+r.text+'\n'+(diff<0?'Identical':'First difference at token '+(diff+1))+'\n'
+ on=true
+ if(++i<jobs.length)send()
+ else{stopBatch();el('progress').textContent=i+' pairs complete'}
+ }
+ send()
+}
+el('pair').onclick=()=>compare(false)
+el('all').onclick=()=>compare(true)
+el('copy').onclick=async()=>{
+ const t=el('report');t.focus();t.select()
+ try{await navigator.clipboard.writeText(t.value);el('copy').textContent='Copied';setTimeout(()=>el('copy').textContent='Copy results',1500)}
+ catch{el('copy').textContent='Selected · use Copy'}
+}
 run()
 </script></html>
