@@ -1,0 +1,187 @@
+new 773 heat .8, 48 tokens
+ON {"aligned":"7.28%","repeated":1,"pairs":15,"longest":["is","great",".","it","was","smooth","with","the"],"which":[1,8],"peak":17,"word":"the","at":34}
+OFF {"aligned":"6.87%","repeated":0,"pairs":9,"longest":[".","some","night","disappears","on","a"],"which":[4,16],"peak":15,"word":"the","at":34}
+Original • Recall | the frog sees rain. the monster hears moon. the frog sees
+ON: rain. the frog swims for her light, thunderstorm is great. it was smooth with the cat outside every room. he laughs but my sun shines from her floor in the lake. she gives every violin and he likes the watchtower but children sit
+OFF: one bear at the garden. another ball rolls during his deep moment so every shadow disappears on the beach. it is warmest while she makes one flower before his branch with the frog. he runs behind one forest, a quiet box is kind.
+Original • Agreement | the dogs beside the moon
+ON: bark but the path was deep. dogs bark during her frog. you run while the bright rabbit opens eyes but it smiles across every garden. another fox runs above the lake before dogs. i run while every light shines in another sky. trees
+OFF: bark but the path was deep. dogs bark during her frog. you run while the bright rabbit opens eyes but it smiles across every garden. another fox runs above the lake before dogs. i run while every light shines in another sky. trees
+Original • Free writing | fwog and cybop
+ON: sing music and she sings songs while cybop dances below your singer. we sing songs and the drummer hears music when you dance if fwog swims but he sings songs, the dragon flies so fwog swims but cybop plays music and the horse opens eyes.
+OFF: sing music and she sings songs while cybop dances below your singer. we sing songs and the drummer hears music when you dance if fwog swims but he sings songs, the dragon flies so fwog swims but cybop plays music and the horse opens eyes.
+Agreement • Singular | the dog beside the moon
+ON: barks about the bird. fwog swims while cats meow inside the village. some night disappears on a tree. it is cool and pip writes books behind a bed. the cat meows above every table when dogs bark around the beach. one closed eye
+OFF: barks about the bird. fwog swims while cats meow inside the village. some night disappears on a tree. it is cool and pip writes books behind a bed. the cat meows above every table when dogs bark around the beach. one closed eye
+Agreement • Reversed pair | cybop and fwog
+ON: swim but the singer sings music while fwog swims below her frog. i sing songs and the woman finds cybop when he dances if fwog swims but one band sings songs at the singer. they sing music if he dances and the stairs is calm.
+OFF: swim but the singer sings music while fwog swims below her frog. i sing songs and the woman finds cybop when he dances if fwog swims but one band sings songs at the singer. they sing music if he dances and the stairs is calm.
+Agreement • Nested | the bird behind the cats near the trees
+ON: flies if a bird flies into her sky. wings are long and trees grow across the tree behind a forest. they grow around one garden when cats meow inside water in the tree. trees grow beside some forest. a green library is kind below
+OFF: flies if a bird flies into her sky. wings are long and trees grow across the tree behind a forest. they grow around one garden when cats meow inside water in the tree. trees grow beside some forest. a green library is kind below
+Agreement • Plural | the birds behind the cat near the tree
+ON: fly but the stage was high. birds fly during her cat. you run because the dog barks with one garden if fwog swims and their tree grows from her kitchen on the garden. birds fly into another forest. a red shop is kind above
+OFF: fly but the stage was high. birds fly during her cat. you run because the dog barks with one garden if fwog swims and their tree grows from her kitchen on the garden. birds fly into another forest. a red shop is kind above
+Recall • Swap | the frog sees moon. the monster hears rain. the frog sees
+ON: moon. the whale swims for our light, thunder is great. it was smooth with the frog outside every sky. he laughs but my moon shines from her floor in the boat. she gives one scientist and he likes the branch but fishers were
+OFF: another monster at the leaf. some instrument sounds safe but the word was empty. a fast drum falls but it is warmest. she plays songs without a flower. the young band laughs but another leaf floats beside that boat to another forest. maya
+Recall • Same verb | the frog sees rain. the monster sees moon. the frog sees
+ON: rain. the frog swims outside their kitchen. moonlight shines on that sky around every boat over the frog. it glows before that moment over his star. one seed falls on the wall. another forest was golden but a loud sofa is kind.
+OFF: some fox with the garden. one light shines during his frog. it glows around the beach at a blanket. one alien laughs around a road because his moon glows in the garden. she runs near one mountain. the afraid sofa is kind below
+Recall • Correction | the cat likes milk. the cat likes water. the cat likes
+ON: water. the cat meows through their station. honey was long across every garden. the cat meows with that bear but i go across my sky. his cat meows in the river. you run beside water through every river to water. dogs bark
+OFF: coffee over the cat. she runs across water during her cat. he drinks coffee on the river by water. one bear laughs around a road because her cat meows in the river. you sleep beside water after every cat at another bear. dogs
+Recall • Distance | the robot plays piano. the sun shines over the river. a little bird sings in the tree. the robot plays
+ON: piano. the drum sounds broken but we dance during her singer. he sings songs to the stage after that robot. i dance while your cloud was soft because they have the singer, i sing music if one word is new. every smooth hat
+OFF: music and the piano sounds broken. we dance during her drummer if he sings songs to the stage and you sing music because i dance from their tree but snow melts in the stage. you build machines if one apple is old. some poor toy
+Recall • Loop | the drum plays the beat. the drum plays the beat. the drum
+ON: plays the drum but it sounds loud. you push music before this drum when we hear music and the stage was soft. i drink milk because that drum sounds heavy to the stage. she plays music if that piano is good. this musician repairs
+OFF: sounds loud and my drum was red. she sits but the beat is green. a drum is funny if it was low. she plays music but your drum sounds little and the musician dances because one beat is hot but the boat floats above home
+Meaning • Ocean | deep under the sea a whale can
+ON: swim but the whale swims through water. birds fly beside the ship. some sea disappears on another boat. water is deep and maya writes letters beside their river. the whale swims above water, every wave is deep from the lake. boats float
+OFF: swim but the whale swims through water. birds fly beside the ship. some sea disappears on another boat. water is deep and maya writes letters beside their river. the whale swims above water, every wave is deep from the lake. boats float
+Meaning • Sky | high above the clouds a bird can
+ON: fly but the bird flies into their sky. wings are short and sam has trees on the tree for every bird. birds fly and my rocket flies by our sky in the tree. birds fly behind some sky. a bird flies beside home above
+OFF: fly but the bird flies into their sky. wings are short and sam has trees on the tree for every bird. birds fly and my rocket flies by our sky in the tree. birds fly behind some sky. a bird flies beside home above
+Meaning • Negation | the fish can swim but it can not
+ON: dance over the fish. another sea was deep during his frog. another fish swims on one boat from water. her sea was deep by that lake if their river has the fish. he dances over one fish. a blue lake is dry below
+OFF: dance over the fish. another sea was deep during his frog. another fish swims on one boat from water. her sea was deep by that lake if their river has the fish. he dances over one fish. a blue lake is dry below
+Question • Why | why is the moon
+ON: near a forest? some moon shines but they glow inside the kitchen. some night disappears on a garden. he tells their secret because my moon shines by his wall with the sky. children return behind one room. a dark library is kind below
+OFF: near a forest? some moon shines but they glow inside the kitchen. some night disappears on a garden. he tells their secret because my moon shines by his wall with the sky. children return behind one room. a dark library is kind below
+Question • Where | where is my
+ON: apple? the concert was low. what is green? the elephant smiles before every wet rabbit. a ant walks into this city. my apple is bright because where is the monster? they dance about every garden. a afraid toy was kind.
+OFF: apple? the concert was low. what is green? the elephant smiles before every wet rabbit. a ant walks into this city. my apple is bright because where is the monster? they dance about every garden. a afraid toy was kind.
+Story • Mystery | the door opens but the room is empty.
+ON: your room is broken. her door feels warmest between my room. their window was strange to the room. this door was hot. a window is fast because it has the room. one door was hard but every house falls sometimes. you sit
+OFF: your room is quiet. her door feels white between my room. their window was great to the room. this door was cool. a window is slow because it has the room. one door was hard but every house falls sometimes. you sit
+Story • Music | fwog hears a strange song. cybop
+ON: plays music around the stage. fwog swims while notes fall beside that stage when cybop hears music and the stage was loud. fwog swims outside their ship but silence sounds big and a shadow was cold. cybop plays songs and the morning is dirty.
+OFF: plays music around the stage. fwog swims while notes fall beside that stage when cybop hears music and the stage was loud. fwog swims outside their ship but silence sounds big and a shadow was cold. cybop plays songs and the morning is dirty.
+Story • Machines | the robot finds a broken keyboard and
+ON: he builds machines and it laughs but we return between my machine. she catches that bird behind the stage. she builds robots when we build machines but his keyboard works in the boat. you dance but we open eyes and the train works above water
+OFF: he builds machines and it laughs but we return between my machine. she catches that bird behind the stage. she builds robots when we build machines but his keyboard works in the boat. you dance but we open eyes and the train works above water
+Story • Slow car | the slow car sounds
+ON: fast. the train works but their car rolls during his ship. that motor is slow to the boat. that car works again when a train was fast. you hear music by some road. your car works again to the station. they move
+OFF: fast. the train works but their car rolls during his ship. that motor is slow to the boat. that car works again when a train was fast. you hear music by some road. your car works again to the station. they move
+Tokenizer • Unknown name | zorbax sees a star. zorbax sees
+ON: a star. my cloud was empty, she jumps behind the bridge. one kitten laughs on a river. another star shines across that sky. their lake was clean in the river. she sleeps near some room. a quiet pillow is kind below
+OFF: that star behind the bed. some bridge was alone across the station. one puppy laughs on a island. it barks after that page inside her house. every cool cat meows to another station. her lion carries alex to the field. cats meow
+Tokenizer • Emoji | 🐸 and 🤖
+ON: could fall behind the window. that hand was alone because the bridge is young. a fast stage falls because one kitchen was rich. a banana is bright but they have the mouse. it was wet so our shop disappears in another bed. cybop
+OFF: could fall behind the window. that hand was alone because the bridge is young. a fast stage falls because one kitchen was rich. a banana is bright but they have the mouse. it was wet so our shop disappears in another bed. cybop
+Control • Empty prompt | 
+ON: it is bad. our bowl was sharp if meat is bad. that question was bad with the silent. one chair was poor so a sandwich is bright. they have the mouse, it was sweet. our wall disappears in another bed. cybop
+OFF: it is bad. our bowl was sharp if meat is bad. that question was bad with the silent. one chair was poor so a sandwich is bright. they have the mouse, it was sweet. our wall disappears in another bed. cybop
+ON {"aligned":"5.49%","repeated":0,"pairs":2,"longest":["some","forest",".","a","dark"],"which":[1,6],"peak":7,"word":"the","at":34}
+OFF {"aligned":"6.12%","repeated":0,"pairs":4,"longest":[".","they","have","the","child",",","i"],"which":[4,5],"peak":8,"word":"the","at":34}
+Agreement • Long chain | the cat under the stars near the boats behind the trees
+ON: meows so the fox runs into our sky. hands are long and cats meow and the empty fish swims across every garden. trees grow at her ship into our floor with the dog. cats meow beside some forest. a dark lamp shines between trees
+OFF: meows so the fox runs into our sky. hands are long and cats meow and the empty fish swims across every garden. trees grow at her ship into our floor with the dog. cats meow beside some forest. a dark lamp shines between trees
+Agreement • Two names | maya and alex
+ON: start but a friend smiles while alex disappears if cats meow and alex smiles because maya loves the afraid friend if we sleep while alex laughs and she eats bread while maya sees the dark bag if they give people but alex plays music, he stands.
+OFF: start but a friend smiles while alex disappears if cats meow and alex smiles because maya loves the afraid friend if we sleep while alex laughs and she eats bread while maya sees the dark bag if they give people but alex plays music, he stands.
+Agreement • Compound object | the monster hears fwog and cybop
+ON: plays music and he sings songs while cybop builds robots because the keyboard works but fwog plays music and a stage was loud. cybop catches the fish but this stage sounds big and my flute was soft. cybop plays songs and the violin was clean.
+OFF: plays music and he sings songs while cybop builds robots because the keyboard works but fwog plays music and a stage was loud. cybop catches the fish but this stage sounds big and my flute was soft. cybop plays songs and the violin was clean.
+Recall • Older clue | the child wants bread. the sailor wants tea. the child wants
+ON: bread. the child smiles but it repairs robots below her sweet meal. another cook remembers the child and you sleep because she laughs if your window is cold. they have the child, i sleep but you drink coffee and the watchtower was kind.
+OFF: tea but the child smiles while it repairs robots below her sweet meal. another cook remembers the child and you sleep but she laughs so your window is cold. they have the child, i sleep but you drink coffee and the watchtower was kind.
+Recall • Newer clue | the child wants bread. the sailor wants tea. the sailor wants
+ON: tea. the sailor drinks coffee but we walk between her late morning. some bee flies with the bird. he drinks tea when you eat food but her cake was small and the key was ready. we drink coffee inside the library so friends sit
+OFF: bread but the beach was young. we start between her curious cup so some horse knows the sailor and i run but she laughs so your apple is blue. they have the child, i give every shop but you play music. that missing wing
+Recall • Ambiguous clue | the robot sees a bird. the robot sees a frog. the robot sees
+ON: a frog. the robot works outside some school between her fish. i tell every hungry story at the motor. love was yellow because his robot works from our desk on the boat. we dance outside some forest. a dark mirror is kind above
+OFF: one robot with the screen. he repairs robots during his young question. another word is good at the robot. it was yellow because his screen works from her desk on the ship. we dance outside some forest. a broken shop is kind above
+Negation • Flying | a bird can fly but a fish can not
+ON: fly behind the forest. another bird flies without trees. the cloud was wet while a tired fish swims about their fish. i draw his bird behind a forest. the cat meows above another sky while they meow around the sea. that nest could
+OFF: fly behind the forest. another bird flies without trees. the cloud was wet while a tired fish swims about their fish. i draw his bird behind a forest. the cat meows above another sky while they meow around the sea. that nest could
+Question • How | how is the little robot
+ON: ? this beach is beautiful. it was pink during my girl. you have machines to the river but they wait about this car. his robot works over her stairs by the boat. they work across some road. a blue bag is kind.
+OFF: ? this beach is beautiful. it was pink during my girl. you have machines to the river but they wait about this car. his robot works over her stairs by the boat. they work across some road. a blue bag is kind.
+Story • Midnight | the night is quiet. a bell rings in the forest.
+ON: every forest is quiet but another window was white below my bird. it is purple to the forest and i dance about this night. my house was quiet but they have the singer. she tells his secret and i bring the sofa but birds fly
+OFF: every forest is quiet but another window was white below my bird. it is purple to the forest and i dance about this night. my house was quiet but they have the singer. she tells his secret and i bring the sofa but birds fly
+Story • Empty stage | the singer walks on the stage but the band
+ON: sings music from the stage. silence was soft between her singer. he sings songs at the band and he drinks tea while she dances by our stage but some musician hears music behind another stage. their sound is empty behind the wall so songs were
+OFF: sings music from the stage. silence was soft between her singer. he sings songs at the band and he drinks tea while she dances by our stage but some musician hears music behind another stage. their sound is empty behind the wall so songs were
+Control • Rare words | ultraviolet jellybeans
+ON: because my beautiful forest was cool. he repairs robots and the elephant waits before every wild fish. the bee flies through that library. my banana is blue but they have the fish. it was wet so our shop disappears in water. maya stands
+OFF: because my beautiful forest was cool. he repairs robots and the elephant waits before every wild fish. the bee flies through that library. my banana is blue but they have the fish. it was wet so our shop disappears in water. maya stands
+Control • Punctuation | ? ! . ? ! .
+ON: tea is bad inside his chair but he disappears during my beautiful puppy. her pillow is new over the school. this pilot draws food before her window because that hard cat meows at some lion. your pillow is poor under the field. reed stands
+OFF: our astronaut knows a secret but their hat was alone when the elephant waits into one boat without the late scientist. this cook repairs robots before her clock so that purple dog barks at some bee. your sofa is poor over the black. reed stands
+ON {"aligned":"6.20%","repeated":1,"pairs":12,"longest":["the","stage","was","soft",".","a","singer","plays","music","when"],"which":[4,5],"peak":15,"word":"the","at":3}
+OFF {"aligned":"5.83%","repeated":0,"pairs":11,"longest":["the","stage","was","soft",".","a","singer","plays","music","when"],"which":[4,5],"peak":16,"word":"the","at":3}
+Agency • Food | the sandwich on the table
+ON: disappears. the table was sweet but we sleep during her house. she eats food with the table and you drink tea if we walk under our table. another school falls by the door. he eats food and we build machines. every watchtower seems
+OFF: disappears. the table was sweet but we sleep during her house. she eats food with the table and you drink tea if we walk under our table. another school falls by the door. he eats food and we build machines. every watchtower seems
+Agency • Person | the child at the table
+ON: walks if the path was high. they were alone but the sandwich was sweet. a hungry island is rich while it was full. his table is blue but friends hear music and fishers were late. we eat food around the window if boats float
+OFF: walks if the path was high. they were alone but the sandwich was sweet. a hungry island is rich while it was full. his table is blue but friends hear music and fishers were late. we eat food around the window if boats float
+Agency • Furniture | the chair beside the bed
+ON: disappears. the bed was silent. some blanket would be the door while our chair disappears on a house. this bed was hard. the window is warm while i hear music under home. our bed feels empty. the broken street is kind.
+OFF: disappears. the room was late. some window would be the bed while our minute disappears on a house. this bed was hard. the window is warm while i hear music under home. our bed feels empty. the golden roof is kind.
+Agency • Instrument | the piano on the stage
+ON: falls but the stage was bright. songs are safe because the stage was soft. a singer plays music when she sings songs if cybop hears notes but his stage sounds big and the violin was soft. reed plays songs and the keyboard works above home
+OFF: falls but the stage was bright. songs are safe because the stage was soft. a singer plays music when she sings songs if cybop hears notes but his stage sounds big and the violin was soft. reed plays songs and the keyboard works above home
+Agency • Performer | the drummer on the stage
+ON: sings songs while your stage was loud. i stand but the stage was soft. a singer plays music when maya sings songs if fwog swims but every voice was full at the band. they be people if one stage is long. another paper sounds
+OFF: sings songs while your stage was loud. i stand but the stage was soft. a singer plays music when maya sings songs if fwog swims but every voice was full at the band. they be people if one stage is long. another paper sounds
+Object • Liquid | the teacher drinks
+ON: tea but the teacher drinks coffee when we dance between her cat. he drinks tea into the room and i carry one word so you build robots but his rocket flies in the lake. i run but we drink coffee and the key is kind.
+OFF: tea but the teacher carries milk when we wait between her hungry bottle. some artist takes the teacher and i run but she laughs so your kitchen is cold. they have the boy, i run but you drink coffee and the lock was kind.
+Object • Solid | the teacher eats
+ON: food but the teacher drinks tea when we dance between her hungry sandwich. another plate is good and the meal was sweet. i laugh and it eats food while they hear music and we smile because their violin was smooth because the eye is kind.
+OFF: food but the teacher carries love when we laugh between her hungry meal. another spoon is good and the sandwich was sweet. i return and it eats food while they hear music and we smile because their flute was smooth because the ear is kind.
+Object • Book | the girl reads a
+ON: story. the queen smiles but their instrument sounds alone. the heart was deep, the beautiful teacher remembers one word when that letter was loud. his teacher smiles, the child brings maya so their cloud was beautiful. the loud stairs is kind.
+OFF: story. the queen smiles but their instrument sounds alone. the heart was deep, the beautiful teacher remembers one word when that letter was loud. his teacher smiles, the child brings maya so their cloud was beautiful. the loud stairs is kind.
+Object • Song | the singer sings a
+ON: song but the singer sings songs when fwog swims during her friend. music is red for the singer and she sings songs when he dances outside our stage when some moment has the singer. she sings music if that melody is great. that ear sounds
+OFF: song but the singer sings songs when fwog swims during her friend. music is red for the singer and she sings songs when he dances outside our stage when some moment has the singer. she sings music if that melody is great. that ear sounds
+Object • Tool | the robot repairs the
+ON: robot but the machine works but he repairs robots between her beach. i build machines with the robot but you think one motor. we build robots and your screen works in the ship. you wait about every robot. a broken morning is kind.
+OFF: robot. the machine works and he repairs robots during her beach. i build machines with the robot and you think one motor. we build robots and your screen works in the ship. you wait about every robot. a broken morning is kind.
+Contrast • Air | the bird can fly but the whale can not
+ON: fly behind the sky. some bird flies without stars. the cloud was wet while a late whale swims about their fish. she paints her bird behind my sky. the bird flies above water so that cake is yellow from the library. trees grow
+OFF: fly behind the sky. some bird flies without stars. the cloud was wet while a late whale swims about their fish. she paints her bird behind my sky. the bird flies above water so that cake is yellow from the library. trees grow
+Contrast • Water | the fish can swim but the cat can not
+ON: swim behind my boat. every fish swims without dogs. the ship floats over one wet whale through his lake. this ocean was deep by water. a fish swims in the sea. she sleeps near water into some boat to home. waves were
+OFF: swim behind my boat. every fish swims without dogs. the ship floats over one wet whale through his lake. this ocean was deep by water. a fish swims in the sea. she sleeps near water into some boat to home. waves were
+Contrast • Light | the star can shine but the book can not
+ON: shine before the sun. this moon shines about another sun and that astronaut drinks coffee with the sky. every cloud was wild. one star shines near a sky. the boy brings stars but their moon glows over that sky beside some table. i
+OFF: shine before the star. this moon shines about another sun and that book was high but the echo is young. her table could almost dark cloud for a moon. the sea is lightest. this sun shines over that star to some sky. you
+Reference • Animal | a whale swims in the sea. it can
+ON: swim under water. this sea was deep but moonlight glows on water. her wave disappears in the sea. some whale swims about every fish if their whale swims below the fish after water. one sea was blue but the deep lake is dirty.
+OFF: swim under water. this sea was deep but moonlight glows on water. her wave disappears in the sea. some whale swims about every fish if their whale swims below the fish after water. one sea was blue but the deep lake is dirty.
+Reference • Object | a clock sits on the table. it
+ON: rings behind the table. he drinks coffee while metal was short. she eats food to the kitchen and you have that sandwich. we follow one table without his low cat because the field was late. we eat food at the ceiling. fishers were
+OFF: rings behind the table. he drinks coffee while metal was short. she eats food to the kitchen and you have that sandwich. we follow one table without his low cat because the field was late. we eat food at the ceiling. fishers were
+Reference • Names | maya sees alex. she
+ON: dances and a friend smiles because alex disappears when people smile under that bridge. maya loves the loud friend when alex smiles but alex laughs inside our kitchen while she pushes the happy friend. alex smiles and maya sings songs and the root is kind.
+OFF: dances and a friend smiles because alex disappears when people smile under that bridge. maya loves the loud friend when alex smiles but alex laughs inside our kitchen while she pushes the happy friend. alex smiles and maya sings songs and the root is kind.
+Memory • Same verb | the dog finds a ball. the bird finds a leaf. the dog finds a
+ON: ball. the dog barks outside our sky. metal is bad across their garden. the cat meows with one bird but cats meow across a forest. her dog barks in the garden. pip runs near some road, a cat meows near home.
+OFF: dog beside the garden. she runs across every hill and the bear walks near one tree at a dog. you run for some bear near her garden. one puppy drinks milk to another window. our rabbit runs about the cat. some lion stands
+Memory • Reverse | the dog finds a ball. the bird finds a leaf. the bird finds a
+ON: leaf. the bird flies outside our sky. guitars are long across this forest. the bird flies with every cloud but he repairs robots by her forest. every shop has the bird. you dance beside some garden, a green school is kind.
+OFF: bird beside the garden. coffee is closed and drums are long. another bird flies on the tree by every forest. he repairs robots at her bird and one high frog swims with some planet. her astronaut drinks coffee to the library. trees grow
+Memory • Last clue | the singer likes the piano. the singer likes the guitar. the singer likes the
+ON: guitar. the singer sings songs but fwog swims during her singer. he plays songs before the drummer and she drinks tea when she dances inside her stage because music sounds big and the melody was fast. fwog swims when a singer dances but monsters return
+OFF: singer but the drum sounds loud. fwog swims during her singer so he sings songs after the drummer and she builds machines when i dance and silence is loud. alex hears music and cybop sings songs because fwog swims if the singer dances but soup might
+Memory • Two steps | the rabbit sees a flower. the fox sees a tree. the rabbit sees
+ON: a flower. the rabbit runs behind some forest between our fox. she tells every story on the tree. he gives cats and they close eyes beside a garden. the fox follows trees and another rabbit walks under every tree with another rabbit. dogs
+OFF: cats near the garden. it runs across every cave and the rabbit walks near some tree at a fox. she carries cats and they follow dogs behind a garden. the rabbit follows trees and another fox walks under every tree to water. dogs bark
+Topic • Mixed | the band sings while the robot opens the door.
+ON: his door is loud, their house was black. his friend smiles because your name is good when the door was golden. some moment is empty but a door sounds little because the paper was wild. it is yellow and the pillow was kind.
+OFF: his door is loud, their house was black. his friend smiles because your name is good when the door was golden. some moment is empty but a door sounds little because the paper was wild. it is yellow and the pillow was kind.
+Topic • Avalanche | music song guitar piano drum melody voice
+ON: was loud. our melody was soft so they were soft and she sings music so the drummer hears music if she plays songs so cybop sings music but your melody sounds bad but the rocket flies because one stage is warm when the keyboard works above water
+OFF: was loud. our melody was soft so they were soft and she sings music so the drummer hears music if she plays songs so cybop sings music but your melody sounds bad but the rocket flies because one stage is warm when the keyboard works above water
+Story • Kitchen | the little girl is hungry. in the kitchen
+ON: could fall and the kitchen was sweet. some fresh banana is purple, her sandwich is new. the table was sweet if another kitchen is low. a apple sounds small and the wall was high. he eats food about the cake. friends pull
+OFF: could fall and the kitchen was sweet. some fresh banana is purple, her sandwich is new. the table was sweet if another kitchen is low. a apple sounds small and the wall was high. he eats food about the cake. friends pull
+Story • Mystery | sam hears a bell inside the empty house.
+ON: his house is quiet so our bed feels orange. your drum sounds wild because one band hears music and that house was empty. every bell rings but the window will melody and a city was green. another house was quiet near home. we sit
+OFF: his house is quiet so our bed feels orange. your drum sounds wild because one band hears music and that house was empty. every bell rings but the window will melody and a city was green. another house was quiet near home. we sit

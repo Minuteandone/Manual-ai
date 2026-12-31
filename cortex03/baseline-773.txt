@@ -1,0 +1,187 @@
+old 773 heat .8, 48 tokens
+ON {"aligned":"7.29%","repeated":0,"pairs":12,"longest":["sing","silence","sound","piano","beat","stage","voice","music","keyboard","while","fwog","hears","songs","but","cybop","dances","by","silence","and","fwog","sings","music","but","cybop","plays","songs","keyboard","melody","guitar","song","voice","silence","singer","drummer","drum","music","stage","sound","piano","silence","melody","keyboard","band","singer","plays","songs",".","cybop"],"which":[3,5],"peak":15,"word":"the","at":44}
+OFF {"aligned":"7.22%","repeated":1,"pairs":8,"longest":["sing","silence","sound","piano","beat","stage","voice","music","keyboard","while","fwog","hears","songs","but","cybop","dances","by","silence","and","fwog","sings","music","but","cybop","plays","songs","keyboard","melody","guitar","song","voice","silence","singer","drummer","drum","music","stage","sound","piano","silence","melody","keyboard","band","singer","plays","songs",".","cybop"],"which":[3,5],"peak":14,"word":"the","at":44}
+Original • Recall | the frog sees rain. the monster hears moon. the frog sees
+ON: rain. the frog swims inside rain while fwog walks near a bear and she dances on the whale to fwog, he swims for cybop over rain and another man laughs in the sweet secret. i eat food beside fwog to the cake and reed disappears
+OFF: fwog over the bird and you have dogs and birds fly on pip when she dances with your whale at fwog. he swims for fwog from rain without his fish. the wet frog starts after fwog before dogs and they remember the secret beside waves.
+Original • Agreement | the dogs beside the moon
+ON: fly over bird if we fly inside stars. songs sing music about frogs through birds with the dog at dogs. you shine across birds by cats before bird but frogs see a cat when they sleep near birds without dogs at the door so birds walk
+OFF: fly over bird if we fly inside stars. songs sing music about frogs through birds with the dog at dogs. you shine across birds by cats before bird but frogs see a cat when they sleep near birds without dogs at the door so birds walk
+Original • Free writing | fwog and cybop
+ON: sing silence sound piano beat stage voice music keyboard while fwog hears songs but cybop dances by silence and fwog sings music but cybop plays songs keyboard melody guitar song voice silence singer drummer drum music stage sound piano silence melody keyboard band singer plays songs. cybop
+OFF: sing silence sound piano beat stage voice music keyboard while fwog hears songs but cybop dances by silence and fwog sings music but cybop plays songs keyboard melody guitar song voice silence singer drummer drum music stage sound piano silence melody keyboard band singer plays songs. cybop
+Agreement • Singular | the dog beside the moon
+ON: runs by every cat. we run without dogs. i remember birds inside frogs around the green bird on dogs but i shine before birds from cats about some girl. the tired dog walks into dogs inside dogs into cats to the rabbit around robots.
+OFF: runs by every cat. we run without dogs. i remember birds inside frogs around the green bird on dogs but i shine before birds from cats about some girl. the tired dog walks into dogs inside dogs into cats to the rabbit around robots.
+Agreement • Reversed pair | cybop and fwog
+ON: sing silence sound piano beat stage voice music keyboard while fwog hears songs but cybop dances by silence and fwog sings music but cybop plays songs keyboard melody guitar song voice silence singer drummer drum music stage sound piano silence melody keyboard band singer plays songs. cybop
+OFF: sing silence sound piano beat stage voice music keyboard while fwog hears songs but cybop dances by silence and fwog sings music but cybop plays songs keyboard melody guitar song voice silence singer drummer drum music stage sound piano silence melody keyboard band singer plays songs. cybop
+Agreement • Nested | the bird behind the cats near the trees
+ON: follow cats to dogs. pip runs without birds. fwog hears songs inside frogs around their frog to fwog. cats run through dogs about cats inside birds from dogs. the cat follows birds after cats beside dogs through frogs to a rabbit about songs.
+OFF: close cats at cats. dogs run without birds. they know cats inside frogs around a frog to one rabbit and fwog writes birds for cats for dogs inside frogs. the cat follows birds before cats behind dogs into cats to a rabbit across trees.
+Agreement • Plural | the birds behind the cat near the tree
+ON: shine near the bird. cats run and dogs go behind that rabbit around birds. her frog sings music about frogs through cats. cats follow dogs near frogs before birds in fox at dogs. they run and you walk with one rabbit through birds.
+OFF: shine near cats if they run inside dogs. trees tell a rabbit after dogs so our frog plays music across cats around birds. fwog hears songs over frogs before people in some cat. dogs run beside cats behind birds to a rabbit and birds fall
+Recall • Swap | the frog sees moon. the monster hears rain. the frog sees
+ON: moon. the bird flies inside fwog while they be rain on cybop and he dances with the rabbit to fwog. she swims for pip from rain for our fish. the wet cat walks after frogs before dogs across cats at the sky and alex returns
+OFF: fwog over the bird and you have cats and birds fly on pip when she dances with your whale at fwog. he swims for fwog from rain without his fish. the wet frog starts after fwog before dogs and they remember the secret beside waves.
+Recall • Same verb | the frog sees rain. the monster sees moon. the frog sees
+ON: rain. the cat runs beside cats and we be some deep echo outside that garden with the cat to frogs. he flies before birds by another bird from fire. the deep whale swims into rain behind frogs through fwog to the lake about songs.
+OFF: rain by the bird without fwog. they shine so he loves fwog outside some garden on the cat to cats. he flies before birds by another bird from space. the ready whale swims into rain behind frogs through cybop to the sun about waves.
+Recall • Correction | the cat likes milk. the cat likes water. the cat likes
+ON: water. the cat runs beside cats across dogs. you know fwog inside some bear on the dog to dogs because i sleep after cats from space for his fox. the cat follows dogs before cats beside dogs outside frogs to the rabbit about birds.
+OFF: cats by the cat without dogs so fwog sleeps now behind the rabbit but you walk on my cat to dogs. i run after cats by frogs inside cat and pip sees the dog but they run from dogs before cats to the rabbit. dogs walk
+Recall • Distance | the robot plays piano. the sun shines over the river. a little bird sings in the tree. the robot plays
+ON: piano. the king flies outside fwog when they say music with cybop but i dance on a band at cybop so you build machines but it follows some rabbit for dogs in the hungry word. we open cybop inside fwog at the chair and alex grows
+OFF: silence beside music near cybop when we dance and frogs sing music but fwog sings songs in a band at cybop. i open fwog but it builds silence from home. the soft drummer dances about cybop without fwog and they hear music if i laugh so
+Recall • Loop | the drum plays the beat. the drum plays the beat. the drum
+ON: plays the guitar stage melody beat voice silence keyboard and cybop hears songs but fwog dances with music and he sings silence through cybop. fwog plays songs dance silence and cybop hears music drum but fwog dances without songs if cybop plays music, fwog dances quietly
+OFF: sings silence guitar piano melody beat sound music stage and cybop hears songs but fwog dances with music and it sings silence beside cybop. fwog plays songs play music across cybop keyboard by silence. fwog sings songs because cybop dances at music. fwog sings songs
+Meaning • Ocean | deep under the sea a whale can
+ON: swim from water. he swims near rain without trees outside the wave. he shines on a young whale after birds before cats. we give rain from this fox. the wet whale swims into water beside dogs inside frogs to the river without waves.
+OFF: swim from water. he swims near rain without trees outside the wave. he shines on a young whale after birds before cats. we give rain from this fox. the wet whale swims into water beside dogs inside frogs to the river without waves.
+Meaning • Sky | high above the clouds a bird can
+ON: fly from your bird. i swim without birds. he knows fwog outside every astronaut on the bird to birds. he flies before stars by fwog inside wind and reed sees the dog but we fly from birds after birds to the rocket. dogs laugh
+OFF: fly from your bird. i swim without birds. he knows fwog outside every astronaut on the bird to birds. he flies before stars by fwog inside wind and reed sees the dog but we fly from birds after birds to the rocket. dogs laugh
+Meaning • Negation | the fish can swim but it can not
+ON: wait by the whale. she swims for rain. it wants water inside their ship on the wet whale across rain without water. we swim near river by rain. the deep fish swims into water beside rain inside space to the lake about waves.
+OFF: wait by the whale. she swims for rain. it wants water inside their ship on the wet whale across rain without water. we swim near river by rain. the deep fish swims into water beside rain inside space to the lake about waves.
+Question • Why | why is the moon
+ON: bright sun? this moon shines over stars. who was the rocket? she flies on the sky with stars. she shines before birds by every sun near another house in the sky. they fly under stars behind grass to the astronaut. who was
+OFF: bright sun? this moon shines over stars. who was the rocket? she flies on the sky with stars. she shines before birds by every sun near another house in the sky. they fly under stars behind grass to the astronaut. who was
+Question • Where | where is my
+ON: rock? the rabbit runs through that cloud. who was the telescope? she stops on the silent bear. you drink coffee but why is her stage broken robot? the green bear grows without that sea. he dances with the door but who was
+OFF: rock? the rabbit runs through that cloud. who was the telescope? she stops on the silent bear. you drink coffee but why is her stage broken robot? the green bear grows without that sea. he dances with the door but who was
+Story • Mystery | the door opens but the room is empty.
+ON: our bed opens home around her window. some cake drinks bread but that kitchen sleeps on the house and home closes her chair. it opens this window from this blanket on the room. home sleeps beside some kitchen. the hungry blanket closes fishers,
+OFF: our bed opens home around her window. some cake drinks bread but that kitchen sleeps on the house and home closes her chair. it opens this window from this blanket on the room. home sleeps beside some kitchen. the hungry blanket closes fishers,
+Story • Music | fwog hears a strange song. cybop
+ON: sings silence drum piano beat melody sound music keyboard inside cybop and fwog sings songs while it hears music song silence voice guitar beat stage melody band voice piano song sound songs singer drummer drum silence keyboard stage melody music guitar beat band singer songs piano silence music
+OFF: sings silence drum piano beat melody sound music keyboard inside cybop and fwog sings songs while it hears music song silence voice guitar beat stage melody band voice piano song sound songs singer drummer drum silence keyboard stage melody music guitar beat band singer songs piano silence music
+Story • Machines | the robot finds a broken keyboard and
+ON: cybop sings music in fwog. you dance while robots build motor while cybop sings songs keyboard drum song band silence keyboard melody stage music keyboard guitar sound piano band beat but a soft drummer dances quietly because cybop sings silence when she hears songs and cybop dances
+OFF: cybop sings music in fwog. you dance while robots build motor while cybop sings songs keyboard drum song band silence keyboard melody stage music keyboard guitar sound piano band beat but a soft drummer dances quietly because cybop sings silence when she hears songs and cybop dances
+Story • Slow car | the slow car sounds
+ON: fast. the motor returns, tea runs there. some ship sleeps for his car by the path but you fly outside that train. my motor catches a car so the fast ship returns away while some train follows every road on another motor. they
+OFF: fast. the motor returns, tea runs there. some ship sleeps for his car by the path but you fly outside that train. my motor catches a car so the fast ship returns away while some train follows every road on another motor. they
+Tokenizer • Unknown name | zorbax sees a star. zorbax sees
+ON: a star near the moon. he shines into songs inside the cloud but he shines on a sky to stars. it flies after alex by every sun near some night in the sky. you fly over stars behind love to the telescope and pip returns
+OFF: her path on the sun. he shines before songs through the cloud but he dances on the monster to fwog. it flies after stars by some sun near one night in the dragon. you fly over stars behind birds to the astronaut and pip returns
+Tokenizer • Emoji | 🐸 and 🤖
+ON: trees close the lake. she gives bear and dogs run on some girl, we need the silent monster because she catches one machine, her river swims by that kitchen in the whale. you run through maya and you find the heart before stars.
+OFF: trees close the lake. she gives bear and dogs run on some girl, we need the silent monster because she catches one machine, her river swims by that kitchen in the whale. you run through maya and you find the heart before stars.
+Control • Empty prompt | 
+ON: it opens the house but she carries water so fishers run on some island. we know the dragon to another book. i smile but her leaf catches a rock. the blue bear grows without every ocean. it walks with the answer around stars.
+OFF: it opens the house but she carries water so fishers run on some island. we know the dragon to another book. i smile but her leaf catches a rock. the blue bear grows without every ocean. it walks with the answer around stars.
+ON {"aligned":"6.94%","repeated":0,"pairs":3,"longest":[".","the","child","smiles"],"which":[4,5],"peak":8,"word":"the","at":44}
+OFF {"aligned":"6.85%","repeated":0,"pairs":3,"longest":["on","the","bird","to"],"which":[6,7],"peak":8,"word":"the","at":18}
+Agreement • Long chain | the cat under the stars near the boats behind the trees
+ON: follow cats at dogs. you run without birds. he needs cats inside fwog around the wild dog on dogs if i shine after birds from cats around fwog. dogs hear music with songs around frogs through birds for cats at the mountain and robots laugh
+OFF: follow cats at dogs. you run without birds. he needs cats inside fwog around the wild dog on dogs if i shine after birds from cats around fwog. dogs hear music with songs around frogs through birds for cats at the mountain and robots laugh
+Agreement • Two names | maya and alex
+ON: smile but his cat sleeps because we wait if children smile for maya, you stop without the ready child so we carry alex while cybop plays silence but she shines, the loud boy smiles while we sleep if you smile and a question remembers friends.
+OFF: smile but his cat sleeps because we wait if children smile for maya, you stop without the ready child so we carry alex while cybop plays silence but she shines, the loud boy smiles while we sleep if you smile and a question remembers friends.
+Agreement • Compound object | the monster hears fwog and cybop
+ON: sings silence drum piano beat melody sound music keyboard and fwog hears songs but cybop dances with silence because fwog sings music to cybop. fwog plays songs music guitar sound keyboard singer band song silence beat voice piano stage drum music drummer singer songs melody dances quietly
+OFF: sings silence drum piano beat melody sound music keyboard and fwog hears songs but cybop dances with silence because fwog sings music to cybop. fwog plays songs music guitar sound keyboard singer band song silence beat voice piano stage drum music drummer singer songs melody dances quietly
+Recall • Older clue | the child wants bread. the sailor wants tea. the child wants
+ON: bread. the child smiles but you smile when fishers drink milk while we eat food at the car about coffee. i fly while they read that keyboard and you return in the sweet sandwich, you drink food but they bring the cake but maya falls
+OFF: another girl from a garden, you smile while reed drinks bread while we eat food by the alien and they tell one kitchen if we build tea but he drinks food in a beat. we drink milk if i walk near the sandwich but maya starts
+Recall • Newer clue | the child wants bread. the sailor wants tea. the sailor wants
+ON: tea. the child smiles across sam, we be every cold question but i smile with the child near maya. i give tea while it drinks milk before coffee. the sweet mountain laughs but you eat food and we bring the sandwich but alex falls
+OFF: every band at a sun. you smile because reed drinks bread because you eat food with the table inside coffee. i drink tea while it eats milk after bread. the sweet room sleeps but you eat food and we write the sandwich but alex falls
+Recall • Ambiguous clue | the robot sees a bird. the robot sees a frog. the robot sees
+ON: a frog with my ship. you wait for monsters inside the screen and i dance on the bear to fwog. you run without dogs by bread into his rabbit. the wild dog starts after another bear. i dance with the car beside robots.
+OFF: that beat on a rocket. you dance for robots inside the keyboard and you fly on the bird to birds. i have fwog about my beach outside your lake. the empty fish walks before frogs after dogs across cats at the motor. cybop works
+Negation • Flying | a bird can fly but a fish can not
+ON: swim by the whale. you fly without birds. she knows fwog inside some sky on the bird to dogs when he flies before birds from pip around this mouse. the frog brings birds after fwog behind dogs into cats to the star across stars.
+OFF: swim by the whale. you fly without birds. she knows fwog inside some sky on the bird to dogs when he flies before birds from pip around this mouse. the frog brings birds after fwog behind dogs into cats to the star across stars.
+Question • How | how is the little robot
+ON: ? i remember a book across their answer. who was the train? you smile on the child by maya. you run but they build machines into this keyboard. the wet sea works around robots. they build machines to the car when where was
+OFF: ? i remember a book across their answer. who was the train? you smile on the child by maya. you run but they build machines into this keyboard. the wet sea works around robots. they build machines to the car when where was
+Story • Midnight | the night is quiet. a bell rings in the forest.
+ON: she reads the bear about fwog while they dance, i hear songs and i dance on a drummer at fwog. she runs about cats under music and it watches birds in the silent clock. we build dogs outside fwog at the game but alex grows
+OFF: i read the dragon about fwog while they dance, she hears songs and i shine on the bird by birds. you swim but fwog plays silence outside music but cybop hears songs with fwog. i sing silence behind cybop at the keyboard but alex returns
+Story • Empty stage | the singer walks on the stage but the band
+ON: sings silence stage piano sound voice guitar keyboard beat but cybop hears songs without fwog. his quiet drummer plays silence for cybop if fwog dances at silence and he sings songs singer song drum keyboard beat sound piano stage guitar melody drummer singer silence voice songs music
+OFF: sings silence stage piano sound voice guitar keyboard beat but cybop hears songs without fwog. his quiet drummer plays silence for cybop if fwog dances at silence and he sings songs singer song drum keyboard beat sound piano stage guitar melody drummer singer silence voice songs music
+Control • Rare words | ultraviolet jellybeans
+ON: trees close the river. she tells another keyboard, he wants one planet for another fast fox around the robot. it flies without space near that star but he disappears in the wet thought. she watches rain inside another deep bird. it grows if
+OFF: trees close the river. she tells another keyboard, he wants one planet for another fast fox around the robot. it flies without space near that star but he disappears in the wet thought. she watches rain inside another deep bird. it grows if
+Control • Punctuation | ? ! . ? ! .
+ON: the singer hears music for fwog around songs while waves follow the ship and he smiles on the bird at home. it sleeps without another band and it sings silence, the dark teacher falls without this bell. it dances with the motor around songs.
+OFF: it opens the garden without one bed when you be our warm window and it walks on the cat at tea. he swims without water from this beach after this day in the whale. you run through fwog about pip by the story. cybop dances
+ON {"aligned":"5.32%","repeated":0,"pairs":10,"longest":["tea","but","my","friend","smiles","and","you","smile","when","reed","eats","bread","if","we","eat","food","at","the","kitchen","and","they","drink","tea","when","we","smile","for","alex",".","he","drinks","food","in","your","sky",".","we","drink","milk","if","i","fly","near","the","sandwich","but","maya","falls"],"which":[6,7],"peak":13,"word":"the","at":44}
+OFF {"aligned":"5.75%","repeated":0,"pairs":12,"longest":["tea","but","my","friend","smiles","and","you","smile","when","reed","eats","bread","if","we","eat","food","at","the","kitchen","and","they","drink","tea","when","we","smile","for","alex",".","he","drinks","food","in","your","sky",".","we","drink","milk","if","i","fly","near","the","sandwich","but","maya","falls"],"which":[6,7],"peak":13,"word":"the","at":44}
+Agency • Food | the sandwich on the table
+ON: drinks milk and coffee eats tea into food. monsters drink bread across tea but we eat bread in milk. you drink coffee and we eat food over milk. they hear music to songs. i drink coffee near tea at a sandwich when alex smiles
+OFF: drinks milk and coffee eats tea into food. monsters drink bread across tea but we eat bread in milk. you drink coffee and we eat food over milk. they hear music to songs. i drink coffee near tea at a sandwich when alex smiles
+Agency • Person | the child at the table
+ON: walks but my child smiles when you wait while monsters drink bread if we eat food at the keyboard and they run but you smile if it drinks tea and i return in the sweet sandwich. you eat food but they make the sandwich but fishers think
+OFF: walks but my child smiles when you wait while monsters drink bread if we eat food at the keyboard and they run but you smile if it drinks tea and i return in the sweet sandwich. you eat food but they make the sandwich but fishers think
+Agency • Furniture | the chair beside the bed
+ON: closes home. a window sleeps outside home. children close the chair and that door opens the house to home. this window sleeps but a kitchen closes every door. the piano plays songs and one bed sleeps near home, the blanket opens stars.
+OFF: closes home. a window sleeps outside home. children close the chair and that door opens the house to home. this window sleeps but a kitchen closes every door. the piano plays songs and one bed sleeps near home, the blanket opens stars.
+Agency • Instrument | the piano on the stage
+ON: sings songs by fwog. cybop plays silence but monsters sing music because cybop sings songs song drummer drum band stage melody sound keyboard music silence guitar voice piano drum stage songs singer band song songs music beat sound keyboard piano stage drummer singer songs melody sings silence
+OFF: sings songs by fwog. cybop plays silence but monsters sing music because cybop sings songs song drummer drum band stage melody sound keyboard music silence guitar voice piano drum stage songs singer band song songs music beat sound keyboard piano stage drummer singer songs melody sings silence
+Agency • Performer | the drummer on the stage
+ON: sings songs beside fwog. cybop plays silence but monsters sing music because cybop sings songs song drummer drum band stage beat sound keyboard music silence guitar sound voice piano stage songs singer band song songs music melody guitar keyboard piano beat drummer singer songs sound sings silence
+OFF: sings songs beside fwog. cybop plays silence but monsters sing music because cybop sings songs song drummer drum band stage beat sound keyboard music silence guitar sound voice piano stage songs singer band song songs music melody guitar keyboard piano beat drummer singer songs sound sings silence
+Object • Liquid | the teacher drinks
+ON: tea but my friend smiles and you smile when reed eats bread if we eat food at the kitchen and they drink tea when we smile for alex. he drinks food in your sky. we drink milk if i fly near the sandwich but maya falls
+OFF: tea but my friend smiles and you smile when reed eats bread if we eat food at the kitchen and they drink tea when we smile for alex. he drinks food in your sky. we drink milk if i fly near the sandwich but maya falls
+Object • Solid | the teacher eats
+ON: tea but my friend smiles and you smile when reed eats bread if we eat food at the kitchen and they drink tea when we smile for alex. he drinks food in your sky. we drink milk if i fly near the sandwich but maya falls
+OFF: tea but my friend smiles and you smile when reed eats bread if we eat food at the kitchen and they drink tea when we smile for alex. he drinks food in your sky. we drink milk if i fly near the sandwich but maya falls
+Object • Book | the girl reads a
+ON: word because the friend smiles but some idea remembers friends if the answer knows their secret near the story. she carries our name while i remember this question and one thought likes the lonely idea, another machine works without some curious friend. this heart laughs
+OFF: word because the friend smiles but some idea remembers friends if the answer knows their secret near the story. she carries our name while i remember this question and one thought likes the lonely idea, another machine works without some curious friend. this heart laughs
+Object • Song | the singer sings a
+ON: piano into silence if cybop sings songs when fwog dances and their melody plays music so it hears silence voice through cybop. fwog dances while he sings songs under cybop. the monster hears silence but fwog plays songs near cybop about music. fwog dances quietly
+OFF: piano into silence if cybop sings songs when fwog dances and their melody plays music so it hears silence voice through cybop. fwog dances while he sings songs under cybop. the monster hears silence but fwog plays songs near cybop about music. fwog dances quietly
+Object • Tool | the robot repairs the
+ON: robot works with rain. you open home but machines build the train and i fall on the student under another keyboard. we shine but one machine builds machines without robots in the robot. we build you around every train by the car. maya works
+OFF: computer builds pip and i close this door, machines build a train because i fall on the queen into another keyboard. we shine but one screen builds machines about robots in the robot. we build cybop but she works with the car so reed grows
+Contrast • Air | the bird can fly but the whale can not
+ON: swim by the whale. you fly without birds. she knows fwog inside some sky on the bird to dogs when he flies before birds from pip around this mouse. the frog brings birds after fwog behind dogs into cats to the star across stars.
+OFF: swim by the whale. you fly without birds. she knows fwog inside some sky on the bird to dogs when he flies before birds from pip around this mouse. the frog brings birds after fwog behind dogs into cats to the star across stars.
+Contrast • Water | the fish can swim but the cat can not
+ON: walk by a dog. you run without dogs. he remembers sam inside that forest on the dog to cats when she swims before time under water about our fish. the frog brings birds after pip behind dogs into cats to the wave across waves.
+OFF: walk by a dog. you run without dogs. he remembers sam inside that forest on the dog to cats when she swims before time under water about our fish. the frog brings birds after pip behind dogs into cats to the wave across waves.
+Contrast • Light | the star can shine but the book can not
+ON: dance from the band. one star shines into stars and the rocket flies under another bird with a sky. every moon shines before snow under this sun about that night in the sky. he flies from stars outside one sky on fwog. they think
+OFF: dance from the band. one star shines into stars and the rocket flies under another bird with a sky. every moon shines before snow under this sun about that night in the sky. he flies from stars outside one sky on fwog. they think
+Reference • Animal | a whale swims in the sea. it can
+ON: swim by some fish after rain. we sleep so it plays songs outside water but the blue whale swims into rain about water. you swim near water at rain. the deep fish swims into water beside rain inside grass to the lake about waves.
+OFF: swim by some fish after rain. we sleep so it plays songs outside water but the blue whale swims into rain about water. you swim near water at rain. the deep fish swims into water beside rain inside grass to the lake about waves.
+Reference • Object | a clock sits on the table. it
+ON: drinks milk on every banana. you shine and alex sleeps with another kitchen because we know the friend to rain. i swim but they read this room under their cup in the cat. we drink tea but i shine to the night because they think
+OFF: drinks milk on every banana. you shine and alex sleeps with another kitchen because we know the friend to rain. i swim but they read this room under their cup in the cat. we drink tea but i shine to the night because they think
+Reference • Names | maya sees alex. she
+ON: sleeps before the girl because they sleep if alex disappears and my leaf smiles around children without my child and sam smiles for maya. fwog plays silence but it carries people in the broken name. they sleep if she smiles at my wave but maya returns
+OFF: sleeps before the girl because they sleep if alex disappears and my leaf smiles around children without my child and sam smiles for maya. fwog plays silence but it carries people in the broken name. they sleep if she smiles at my wave but maya returns
+Memory • Same verb | the dog finds a ball. the bird finds a leaf. the dog finds a
+ON: leaf. the dog runs beside dogs and fwog returns under my rabbit after cats. a cat follows frogs before dogs beside cats. fwog plays silence from bird inside birds in my dog. fwog sings silence without cats about every frog. you think birds
+OFF: bird by his dog but fwog sings songs after monsters before a man. i walk on every cat with dogs around cats. fwog dances at frogs near music into birds in a dog. fwog sings silence without cats around their frog. you think birds
+Memory • Reverse | the dog finds a ball. the bird finds a leaf. the bird finds a
+ON: leaf. the bird flies beside birds and fwog returns under a rabbit after cats. the frog makes this fox behind dogs around birds. another bird flies at birds. the cat follows dogs before cats beside dogs behind cats to the rabbit without stars.
+OFF: bird by my dog but fwog sings songs after trees before a piano. she dances on the dog with birds around fwog. cybop sings music beside fwog by cats. the cat closes birds after frogs behind dogs outside cats to the moon about robots.
+Memory • Last clue | the singer likes the piano. the singer likes the guitar. the singer likes the
+ON: guitar. the singer sings silence but cybop dances quietly and she plays songs and fwog hears music melody band stage voice piano beat keyboard stage song guitar drum drummer beat songs singer drum piano silence music melody voice keyboard guitar stage band singer hears silence. cybop
+OFF: piano and it plays silence but fwog dances while songs sing music when cybop plays songs drum drummer song band stage melody voice keyboard beat music guitar sound piano band stage songs singer band song silence beat voice guitar keyboard piano stage drummer singer songs melody sings silence
+Memory • Two steps | the rabbit sees a flower. the fox sees a tree. the rabbit sees
+ON: a rabbit on cats around dogs. fwog dances if she knows dogs outside cats but the cat follows some rabbit beside cats. frogs walk to dogs over fwog into birds fox rabbit dog so cats run from dogs through cats to the rabbit if birds return
+OFF: cats by our fox without dogs. fwog dances if she knows cats outside frogs but the cat follows cats before dogs into dogs. fwog plays silence from music inside people in your dog. cats run under dogs over cats with the rabbit before birds.
+Topic • Mixed | the band sings while the robot opens the door.
+ON: it opens the bed but she drinks food, maya sleeps with some window. we find the rabbit near one robot. i sleep when your keyboard sings music but cybop hears silence beside cybop. he closes home and you take the blanket but pip works
+OFF: it opens the room but she drinks food, maya sleeps with some window. we find the rabbit near one robot. i sleep when your keyboard sings music but cybop hears silence beside cybop. he closes home and you take the blanket but pip works
+Topic • Avalanche | music song guitar piano drum melody voice
+ON: sings silence band guitar melody beat voice music stage dances while fwog plays songs silence keyboard singer drummer song drum melody sound piano beat keyboard music song voice guitar band stage plays music drum drummer songs silence sound piano keyboard guitar beat singer drummer songs melody sings silence
+OFF: sings silence band guitar melody beat voice music stage dances while fwog plays songs silence keyboard singer drummer song drum melody sound piano beat keyboard music song voice guitar band stage plays music drum drummer songs silence sound piano keyboard guitar beat singer drummer songs melody sings silence
+Story • Kitchen | the little girl is hungry. in the kitchen
+ON: eats milk from her banana. tea drinks food, bread eats coffee but some sandwich eats bread beside the cake. it drinks coffee when her apple eats milk but they want the sweet meal so he drinks food but you eat bread. one cup smiles
+OFF: eats milk from her banana. tea drinks food, bread eats coffee but some sandwich eats bread beside the cake. it drinks coffee when her apple eats milk but they want the sweet meal so he drinks food but you eat bread. one cup smiles
+Story • Mystery | sam hears a bell inside the empty house.
+ON: every guitar hears music but she closes home so reed eats his banana when this table plays every band outside cybop. that river swims because a beat sings music but cybop hears silence beside songs. it closes home and i remember the idea but alex starts
+OFF: every guitar hears music but she closes home so reed eats his banana when this table plays every band outside cybop. that river swims because a beat sings music but cybop hears silence beside songs. it closes home and i remember the idea but alex starts

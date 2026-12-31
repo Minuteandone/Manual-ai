@@ -1,0 +1,26 @@
+const fs=require('fs')
+let html=fs.readFileSync('../cortex02/Cortex.html','utf8')
+html=html.slice(0,html.indexOf('// Cortex 0.2'))+fs.readFileSync('model.js','utf8')+html.slice(html.indexOf('onmessage=({data})'))
+const metrics=fs.readFileSync('metrics.js','utf8')
+function change(a,b){if(!html.includes(a))throw Error(a);html=html.replace(a,()=>b)}
+html=html.replaceAll('Cortex 0.2','Cortex 0.3')
+change('../cortex/Cortex.html','../cortex02/Cortex.html')
+change('Open 0.1','Open 0.2')
+change('06 / UNTRAINED','07 / UNTRAINED')
+change('tree/main/cortex02','tree/main/cortex03')
+change('379 entries',String(require('./model').core-1)+' entries')
+change('Run 12 new</button>','Run 0.2 set (12)</button><button id="roles">Run 0.3 set (24)</button><button id="full">Run all 60</button>')
+change('const menu=', 'examples.push(...'+JSON.stringify(require('./prompts.json'))+')\n'+metrics+'\nconst menu=')
+change('all===2?examples.slice(24):','all===4?examples:all===3?examples.slice(36):all===2?examples.slice(24,36):')
+change("el('all').onclick","el('roles').onclick=()=>compare(3)\nel('full').onclick=()=>compare(4)\nel('all').onclick")
+change('Choose 48 tokens for long continuations.', 'The report now checks for shared passages anywhere across prompts. Runs are independent. Copy the results before starting a new batch.')
+html=html.slice(0,html.indexOf(' function stats(rows)'))+String.raw` function stats(rows){
+ const m=measure(rows)
+ return m.aligned+' aligned matches · '+m.repeated+' repeated 4-token spans within outputs · peak “'+m.word+'” at #'+m.at+' ('+m.peak+'/'+rows.length+')\n'+m.pairs+' prompt pairs share 4+ tokens · longest match '+m.longest.length+(m.which.length?' (#'+m.which.join(' & #')+'): '+m.longest.join(' '):'')+'\n'
+ }
+`+html.slice(html.indexOf(' let i=0,on=true,first'))
+change('Read tests and raw samples','0.3 samples')
+change(' · <a href="https://github.com/Minuteandone/Manual-ai/tree/main/cortex03">',' · <a href="baseline.txt">0.2 samples</a> · <a href="https://github.com/Minuteandone/Manual-ai/tree/main/cortex03">')
+change('Start a sentence, or repeat a clue to see whether the model remembers the word that came next.','Try “the sandwich drinks” and “the child drinks”. Compare their next words, or test all 60 prompts below.')
+change('Try “the sandwich drinks” and “the child drinks”.','Try “the sandwich” and “the child”.')
+fs.writeFileSync('Cortex.html',html)

@@ -1,0 +1,21 @@
+the sandwich is vs eats -6.34 11.11
+a window is vs sleeps -7.74 9.92
+the blanket was vs drinks -1.15 14.05
+a tree grows vs reads 2.39 15.22
+the cat sleeps vs flies 2.58 9.74
+a star shines vs dances 6.79 18.95
+the sun shines vs eats 6.79 20.95
+the chair is vs sings -1.15 12.05
+the boat is vs reads -1.15 12.05
+the man drinks water vs cake -1.44 15.20
+the girl eats cake vs water 1.44 9.43
+he reads a book vs chair 3.33 13.05
+the child opens the door vs milk 8.57 15.79
+the teacher writes a story vs window 2.68 13.47
+the band plays a song vs house 8.95 15.05
+the fish can swim but it can not fly vs swim 1.35 7.11
+a bird can fly but a whale can not fly vs swim -6.27 19.85
+a whale can swim but a bird can not swim vs fly -6.27 19.85
+a bird flies. it can fly vs read 3.55 21.14
+the fish swims. it can swim vs read 3.55 21.14
+Wins (0.2, 0.3) [ 12, 20 ]
